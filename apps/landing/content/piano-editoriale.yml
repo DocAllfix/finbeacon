@@ -802,7 +802,7 @@ voci:
     link_interni: ["budget-tesoreria", "cash-flow-excel"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: software-cash-flow
     data: 2026-11-21
     verifica: "Non nominare né confrontare prodotti concorrenti; nessuna promessa (parole vietate di REDAZIONE.md)."
@@ -831,9 +831,19 @@ voci:
     link_interni: ["ros-roi-roe", "pfn-ebitda", "ebitda", "cash-flow"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: indici-di-bilancio
+    data: 2026-12-02
     verifica: "Ogni formula con <Formula> (motore) o <Rapporto>."
-    note: "Nodo che collega le guide sui singoli indici (le voci M2-W3-02 e seguenti)."
+    note: >
+      Nodo che collega le guide sui singoli indici (le voci M2-W3-02 e seguenti): quando escono
+      indice-liquidita, margine-di-struttura, capitale-circolante-netto e indice-indebitamento,
+      aggiungere i link nelle sezioni corrispondenti. Fonti lette il 30/11/2026: artt. 2424, 2425,
+      2428 (secondo comma) e 2435-bis c.c., art. 3, commi 3 e 4, CCII (Normattiva, testo vigente);
+      documento CNDCEC su EBITDA e PFN (marzo 2024), pagg. 3, 4, 13-15 (numerazione stampata).
+      Nessuna soglia di legge né valore ottimale: nessuna fonte primaria li contiene. Nessuna soglia
+      del DSCR citata: il documento CNDCEC sugli indici dell'allerta resta non letto (il 30/11/2026
+      commercialisti.it rispondeva 520 alla ricerca dall'ambiente cloud).
 
   - id: indice-liquidita
     calendario: M2-W3-02
