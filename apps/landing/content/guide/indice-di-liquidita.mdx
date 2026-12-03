@@ -1,0 +1,193 @@
+---
+titolo: "Indice di liquidità: current ratio e quick ratio"
+descrizione: "Current ratio, quick ratio e liquidità immediata: formule, voci dell'art. 2424 c.c. da cui partono, nomi che cambiano e valori di riferimento."
+data: 2026-12-05
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "indice di liquidità"
+fonti:
+  - titolo: "Codice civile, art. 2424 – Contenuto dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424"
+  - titolo: "Codice civile, art. 2424-bis – Disposizioni relative a singole voci dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424bis"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice della crisi d'impresa e dell'insolvenza, art. 3 (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3"
+correlati: [indici-di-bilancio, cash-flow-previsionale]
+---
+
+L'indice di liquidità misura se l'attivo che diventa cassa entro dodici mesi copre il passivo che
+scade nello stesso periodo. Si calcola in due versioni: il current ratio (attivo corrente diviso
+passivo corrente) e il quick ratio, che toglie le rimanenze dal numeratore. Nessuna norma ne fissa
+la formula o un valore minimo.
+
+I testi di legge citati sono quelli vigenti su Normattiva al 3 dicembre 2026: artt. 2424 e 2424-bis
+c.c. nel testo in vigore dal 1° gennaio 2016, art. 2435-bis c.c. nel testo in vigore dal 10 agosto
+2025, art. 3 del Codice della crisi nel testo in vigore dal 28 settembre 2024.
+
+## Come si calcolano current ratio e quick ratio?
+
+Tutti e tre gli indici di liquidità hanno lo stesso denominatore, il passivo corrente, e cambiano
+solo in quello che mettono sopra. Più il numeratore è stretto, più l'indice è prudente.
+
+| Indice                        | Formula                                                        | Cosa lascia fuori                  |
+| ----------------------------- | -------------------------------------------------------------- | ---------------------------------- |
+| Current ratio                 | Attivo corrente / Passivo corrente                             | Niente: entrano anche le rimanenze |
+| Quick ratio (acid test)       | (Liquidità immediate + Liquidità differite) / Passivo corrente | Le rimanenze                       |
+| Indice di liquidità immediata | Liquidità immediate / Passivo corrente                         | Rimanenze e crediti                |
+
+Per l'esempio si usa un'impresa commerciale inventata, con molto magazzino. Dati di partenza, già
+riclassificati per scadenza:
+
+| Voce                                       | Importo     |
+| ------------------------------------------ | ----------- |
+| Liquidità immediate (cassa e banche)       | 150.000 €   |
+| Liquidità differite (crediti entro l'anno) | 650.000 €   |
+| Rimanenze                                  | 900.000 €   |
+| Passivo corrente                           | 1.250.000 € |
+
+<Rapporto
+  nome="Current ratio"
+  num={["Attivo corrente", 1700000]}
+  den={["Passivo corrente", 1250000]}
+  formato="x"
+/>
+
+<Rapporto
+  nome="Quick ratio"
+  num={["Liquidità immediate e differite", 800000]}
+  den={["Passivo corrente", 1250000]}
+  formato="x"
+/>
+
+<Rapporto
+  nome="Indice di liquidità immediata"
+  num={["Liquidità immediate", 150000]}
+  den={["Passivo corrente", 1250000]}
+  formato="x"
+/>
+
+## Che differenza c'è tra i due?
+
+La differenza è il magazzino, e la distanza fra i due indici ne misura il peso. Nell'esempio il
+current ratio è sopra uno e il quick ratio sotto: il passivo a breve è coperto solo se le rimanenze
+si vendono e si incassano entro l'anno. Il quick ratio risponde a una domanda più dura: quanto del
+debito a breve si paga senza vendere un pezzo in più.
+
+Quale dei due guardare dipende dall'attività. In un'impresa di servizi senza scorte i due indici
+quasi coincidono; in un commerciale o in un'impresa di costruzioni con lavori in corso il current
+ratio può sembrare tranquillo mentre il quick ratio dice che la cassa dipende tutta dalla rotazione
+del magazzino. È lì che vanno guardati i giorni di giacenza e di incasso.
+
+## Liquidità primaria e secondaria: attenzione ai nomi
+
+I nomi non sono uniformi. Nessuna norma definisce «indice di liquidità primaria», «secondaria»,
+«indice di disponibilità» o «liquidità corrente», e in rete si trovano usati in modo opposto: c'è chi
+chiama primaria la liquidità che esclude il magazzino e secondaria quella che lo comprende, e chi
+fa il contrario. Anche «indice di liquidità» da solo, a seconda del testo, indica il current ratio
+oppure il quick ratio.
+
+Davanti a una banca o in una relazione conviene quindi scrivere la formula accanto al nome, e
+tenerla uguale in tutti gli esercizi. Due indici con lo stesso nome e numeratori diversi non si
+confrontano.
+
+## Da quali voci dell'art. 2424 c.c. si parte?
+
+Si parte dall'attivo circolante (C) e dai debiti (D), ma non si prendono così come sono. Lo schema
+dell'[art. 2424
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424)
+ordina l'attivo per destinazione: l'[art. 2424-bis, primo
+comma](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424bis),
+vuole fra le immobilizzazioni gli elementi «destinati ad essere utilizzati durevolmente», non quelli
+che scadono oltre l'anno. Gli indici di liquidità chiedono invece una separazione per scadenza.
+L'art. 2424 dà una parte dell'informazione che serve:
+
+1. **Crediti del circolante (C.II)**: vanno indicati separatamente, per ciascuna voce, gli importi
+   esigibili oltre l'esercizio successivo. Quella parte esce dal numeratore.
+2. **Crediti delle immobilizzazioni finanziarie (B.III.2)**: vanno indicati gli importi esigibili
+   entro l'esercizio successivo. Quella parte entra fra le liquidità differite.
+3. **Debiti (D)**: vanno indicati, per ciascuna voce, gli importi esigibili oltre l'esercizio
+   successivo. Il resto, comprese le rate dei mutui in scadenza nell'anno (D.4), è passivo corrente.
+4. **Disponibilità liquide (C.IV)**: depositi bancari e postali, assegni, denaro e valori in cassa
+   sono le liquidità immediate. Dove collocare i titoli del circolante (C.III) è una scelta da
+   dichiarare.
+
+Altre voci lo schema non le ripartisce per scadenza, e la collocazione resta all'analista: ratei e
+risconti (attivo D, passivo E), fondi per rischi e oneri (B), TFR (C), rimanenze a lento rigiro.
+Gli acconti ricevuti dai clienti (D.6) hanno la loro scadenza, ma si estinguono consegnando merce,
+non pagando: chi li lascia nel passivo corrente lo dica. Lasciare dentro i crediti oltre l'anno
+cambia l'indice in modo visibile. Nell'esempio, se 200.000 € di
+crediti esigibili oltre l'esercizio restano nel numeratore:
+
+<Rapporto
+  nome="Current ratio non riclassificato"
+  num={["Attivo corrente con crediti oltre l'anno", 1900000]}
+  den={["Passivo corrente", 1250000]}
+  formato="x"
+/>
+
+Nel bilancio abbreviato la separazione resta obbligatoria: l'[art. 2435-bis
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis)
+vuole che nelle voci C.II dell'attivo e D del passivo siano indicati separatamente crediti e debiti
+esigibili oltre l'esercizio successivo. Permette però di comprendere i ratei e risconti attivi nei
+crediti (C.II) e i ratei e risconti passivi nei debiti (D), e di esporre solo le voci con lettere
+maiuscole e numeri romani: il dettaglio della quota a breve dei crediti immobilizzati, e quello delle
+singole rimanenze, va chiesto al cliente.
+
+## Qual è il valore di riferimento?
+
+Non esiste un valore di riferimento fissato da una norma. Le regole pratiche che circolano (current
+ratio intorno a due, quick ratio almeno pari a uno) sono convenzioni di manuale, non riferimenti
+normativi, e vanno presentate come tali. L'[art. 3, comma 3, lettera a),
+CCII](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3)
+chiede di leggere gli squilibri «rapportati alle specifiche caratteristiche dell'impresa e
+dell'attività imprenditoriale svolta»: un current ratio sufficiente per una società di servizi può
+non esserlo per un commerciale con magazzino lento.
+
+Un indice sotto uno dice che, alla data del bilancio, il passivo a breve supera l'attivo che
+diventa cassa nell'anno. Non dice ancora che l'impresa non paga: conta in che ordine arrivano
+incassi e scadenze dentro i dodici mesi, e se gli affidamenti a breve vengono rinnovati. Il confronto
+più utile resta la serie dello stesso cliente, con la stessa definizione, negli ultimi tre esercizi.
+
+<Nota>
+
+FinBeacon non dà un giudizio sugli indici di liquidità: le fasce del prodotto riguardano ROS, ROI,
+ROE, PFN/EBITDA e DSCR, e sono soglie prudenziali di FinBeacon, non soglie di legge. Come entrano nel
+punteggio è descritto nel [metodo](/#metodo).
+
+</Nota>
+
+## Perché l'indice di liquidità non basta per la crisi d'impresa?
+
+Perché è una fotografia alla data di chiusura, mentre la norma guarda avanti. L'art. 3, comma 3,
+lettera b), CCII chiede assetti capaci di verificare la sostenibilità dei debiti e le prospettive di
+continuità «almeno per i dodici mesi successivi». L'orizzonte è lo stesso dell'indice, ma la
+verifica si fa sui flussi previsti, non sugli stock del 31 dicembre: un current ratio buono a fine
+anno non dice nulla su un rimborso concentrato a marzo.
+
+I segnali del comma 4 dello stesso articolo, poi, sono debiti già scaduti: retribuzioni scadute da
+almeno trenta giorni per oltre la metà del monte mensile, debiti verso fornitori scaduti da almeno
+novanta giorni superiori a quelli non scaduti, esposizioni bancarie scadute o sconfinate da oltre
+sessanta giorni per almeno il cinque per cento del totale, le esposizioni dell'art. 25-novies. Un
+quick ratio in calo per più esercizi è uno dei modi di vederli arrivare. Il passo successivo è il
+piano di tesoreria, spiegato nella guida sul [cash flow
+previsionale](/guide/cash-flow-previsionale).
+
+## Cosa verificare, in quest'ordine
+
+1. **La definizione**: quale formula si usa, con il nome scritto accanto, uguale negli esercizi.
+2. **La riclassificazione**: crediti C.II oltre l'esercizio fuori, crediti B.III.2 entro
+   l'esercizio dentro, debiti D separati per scadenza, rate dei mutui dell'anno nel passivo
+   corrente.
+3. **Le voci senza scadenza**: ratei e risconti, fondi, TFR, acconti da clienti, titoli del
+   circolante, con la collocazione dichiarata.
+4. **Il magazzino**: distanza fra current e quick ratio, e rimanenze a lento rigiro.
+5. **La serie storica** dello stesso cliente, prima di qualunque valore di riferimento.
+6. **I flussi dei dodici mesi successivi**, perché l'indice è uno stock e la norma chiede una
+   verifica prospettica.
+
+Come l'indice di liquidità si legge insieme a margine di struttura, redditività e debito è spiegato
+nella guida sugli [indici di bilancio](/guide/indici-di-bilancio). Per vedere come FinBeacon mette
+in un giudizio unico redditività, debito e cassa prospettica si può guardare
+l'[anteprima](/#anteprima) del cliente di esempio, oppure [chiedere una demo](/#richiesta).

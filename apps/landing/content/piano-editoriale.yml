@@ -831,7 +831,7 @@ voci:
     link_interni: ["ros-roi-roe", "pfn-ebitda", "ebitda", "cash-flow"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: indici-di-bilancio
     data: 2026-12-02
     verifica: "Ogni formula con <Formula> (motore) o <Rapporto>."
@@ -871,8 +871,17 @@ voci:
     link_interni: ["indici-di-bilancio"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: indice-di-liquidita
+    data: 2026-12-05
     verifica: 'Esempio solo con <Rapporto formato="x">.'
+    note: >
+      Fonti lette il 03/12/2026: artt. 2424, 2424-bis (primo comma) e 2435-bis c.c., art. 3, commi 3
+      e 4, CCII (Normattiva, testo vigente). Nessun valore di riferimento attribuito a norme: nessuna
+      fonte primaria lo contiene. Le soglie settoriali dell'indice di liquidità del documento CNDCEC
+      sugli indici dell'allerta (ottobre 2019) non sono citate: il 03/12/2026 il PDF non si apriva da
+      commercialisti.it (risposte 500 e 520), e circola solo in copie di terzi. Nessuna soglia del DSCR
+      citata. Quando esce capitale-circolante-netto, collegarla dalla sezione sulla riclassificazione.
 
   - id: margine-di-struttura
     calendario: M2-W4-01
