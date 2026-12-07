@@ -871,7 +871,7 @@ voci:
     link_interni: ["indici-di-bilancio"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: indice-di-liquidita
     data: 2026-12-05
     verifica: 'Esempio solo con <Rapporto formato="x">.'
@@ -903,8 +903,17 @@ voci:
     link_interni: ["indici-di-bilancio"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: margine-di-struttura
+    data: 2026-12-09
     verifica: "Esempio solo con <Conto>."
+    note: >
+      Fonti lette il 07/12/2026: artt. 2424, 2424-bis (primo comma), 2427 (primo comma, nn. 6,
+      19-bis e 22), 2435-bis e 2467 c.c., art. 3, commi 3 e 4, CCII (Normattiva, testo vigente).
+      Nessun valore di riferimento attribuito a norme: nessuna fonte primaria lo contiene. Nessun
+      documento CNDCEC citato; nessuna soglia del DSCR. Il quoziente secondario è descritto senza
+      riquadro (il numeratore sarebbe una somma scritta a mano). Quando esce
+      capitale-circolante-netto, collegarla dalla sezione sulla quadratura con il CCN.
 
   - id: capitale-circolante-netto
     calendario: M2-W4-02

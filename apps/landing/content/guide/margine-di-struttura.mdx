@@ -1,0 +1,277 @@
+---
+titolo: "Margine di struttura primario e secondario: formula e lettura"
+descrizione: "Margine di struttura primario e secondario: formule, voci dell'art. 2424 c.c. da cui partono, cosa vuol dire se è negativo, finanziamenti soci e leasing."
+data: 2026-12-09
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "margine di struttura"
+fonti:
+  - titolo: "Codice civile, art. 2424 – Contenuto dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424"
+  - titolo: "Codice civile, art. 2424-bis – Disposizioni relative a singole voci dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424bis"
+  - titolo: "Codice civile, art. 2427 – Contenuto della nota integrativa (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice civile, art. 2467 – Finanziamenti dei soci (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2467"
+  - titolo: "Codice della crisi d'impresa e dell'insolvenza, art. 3 (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3"
+correlati: [indici-di-bilancio, indice-di-liquidita]
+---
+
+Il margine di struttura dice se le immobilizzazioni sono finanziate con fonti altrettanto durevoli.
+Il primario è patrimonio netto meno immobilizzazioni; il secondario aggiunge al patrimonio il
+passivo consolidato, cioè le fonti che scadono oltre dodici mesi. Nessuna norma ne fissa la formula
+o un valore minimo: conta come si riclassificano le voci.
+
+I testi di legge citati sono quelli vigenti su Normattiva al 7 dicembre 2026: artt. 2424, 2424-bis
+e 2427 c.c. nel testo in vigore dal 1° gennaio 2016, art. 2435-bis c.c. nel testo in vigore dal 10
+agosto 2025, art. 2467 c.c. nel testo in vigore dal 15 agosto 2020, art. 3 del Codice della crisi
+nel testo in vigore dal 28 settembre 2024.
+
+## Come si calcola il margine di struttura?
+
+Si calcola in due versioni, che cambiano solo nelle fonti messe a confronto con le immobilizzazioni.
+Ciascuna ha un quoziente gemello, che dice la stessa cosa in forma di rapporto.
+
+| Indice                            | Formula                                                     | Altri nomi in uso                                   |
+| --------------------------------- | ----------------------------------------------------------- | --------------------------------------------------- |
+| Margine di struttura primario     | Patrimonio netto − Immobilizzazioni                         | Essenziale, di primo livello                        |
+| Margine di struttura secondario   | Patrimonio netto + Passivo consolidato − Immobilizzazioni   | Globale, complessivo, allargato, di secondo livello |
+| Quoziente di struttura primario   | Patrimonio netto / Immobilizzazioni                         | Indice di autocopertura delle immobilizzazioni      |
+| Quoziente di struttura secondario | (Patrimonio netto + Passivo consolidato) / Immobilizzazioni | Indice di copertura delle immobilizzazioni          |
+
+I nomi non sono uniformi: nessuna norma li definisce, e manuali e siti usano «globale» o
+«allargato» a volte per il secondario, a volte con definizioni diverse del passivo consolidato. In
+una relazione o davanti alla banca conviene scrivere la formula accanto al nome.
+
+Per l'esempio si usa un'impresa manifatturiera inventata, con lo stato patrimoniale già
+riclassificato:
+
+| Impieghi                        | Importo     | Fonti               | Importo     |
+| ------------------------------- | ----------- | ------------------- | ----------- |
+| Immobilizzazioni (attivo fisso) | 2.000.000 € | Patrimonio netto    | 800.000 €   |
+| Rimanenze                       | 700.000 €   | Passivo consolidato | 900.000 €   |
+| Liquidità differite             | 900.000 €   | Passivo corrente    | 2.100.000 € |
+| Liquidità immediate             | 200.000 €   |                     |             |
+
+<Conto
+  totale="Margine di struttura primario"
+  righe={[
+    ["Patrimonio netto", 800000],
+    ["Immobilizzazioni", -2000000],
+  ]}
+/>
+
+<Conto
+  totale="Margine di struttura secondario"
+  righe={[
+    ["Patrimonio netto", 800000],
+    ["Passivo consolidato", 900000],
+    ["Immobilizzazioni", -2000000],
+  ]}
+/>
+
+<Rapporto
+  nome="Quoziente di struttura primario"
+  num={["Patrimonio netto", 800000]}
+  den={["Immobilizzazioni", 2000000]}
+  formato="x"
+/>
+
+Il quoziente secondario si calcola allo stesso modo, con patrimonio e passivo consolidato al numeratore. Margine e quoziente si leggono insieme: il margine dà la dimensione in euro dello scoperto, il
+quoziente permette di confrontare imprese e esercizi di taglia diversa.
+
+## Cosa significa se il margine di struttura è negativo?
+
+Dipende da quale dei due è negativo. Un primario negativo vuol dire che i soci non coprono da soli
+le immobilizzazioni: non è di per sé un segnale, se la differenza è coperta da debito a medio e
+lungo termine. Un secondario negativo vuol dire che una parte delle
+immobilizzazioni è finanziata con passivo che scade entro dodici mesi.
+
+È il caso dell'esempio: entrambi i margini sono negativi. In pratica l'impresa ha pagato una parte
+degli impianti con il fido di conto corrente o con lo scaduto verso fornitori, e ogni anno deve
+rinnovare a breve ciò che ripagherà in molti anni. Finché le banche rinnovano, il bilancio regge; un
+fido revocato diventa un problema di cassa immediato.
+
+Un consolidamento del debito si vede subito sul margine. Se 600.000 € di debito a breve verso banche vengono
+consolidati in un mutuo, di cui 480.000 € esigibili oltre l'esercizio successivo, la parte oltre
+l'anno passa nel passivo consolidato:
+
+<Conto
+  totale="Margine di struttura secondario dopo il consolidamento"
+  righe={[
+    ["Patrimonio netto", 800000],
+    ["Passivo consolidato di partenza", 900000],
+    ["Quota del mutuo oltre l'esercizio", 480000],
+    ["Immobilizzazioni", -2000000],
+  ]}
+/>
+
+Il primario non si muove: il debito resta debito. Per migliorarlo servono utili trattenuti o
+apporti dei soci. Per questo i due margini rispondono a domande diverse: il secondario dice se la
+struttura delle scadenze è coerente, il primario quanto l'impresa dipende da terzi per i suoi
+investimenti durevoli.
+
+## Da quali voci dell'art. 2424 c.c. si parte?
+
+Si parte dalle immobilizzazioni (attivo B), dal patrimonio netto (passivo A) e dai debiti (passivo
+D), ma non si prendono così come sono. L'[art. 2424-bis, primo
+comma, c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424bis)
+vuole fra le immobilizzazioni gli elementi «destinati ad essere utilizzati durevolmente»: è un
+criterio di destinazione, mentre il margine di struttura ragiona per scadenza. Lo schema dell'[art.
+2424 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424)
+dà le informazioni per riallineare i due criteri:
+
+1. **Crediti delle immobilizzazioni finanziarie (B.III.2)**: lo schema chiede di indicare gli
+   importi esigibili entro l'esercizio successivo. Quella parte esce dall'attivo fisso e va
+   nelle liquidità differite.
+2. **Crediti del circolante (C.II)**: lo schema chiede di indicare, per ciascuna voce, gli importi
+   esigibili oltre l'esercizio successivo. Quella parte entra nell'attivo fisso.
+3. **Debiti (D)**: lo schema chiede di indicare, per ciascuna voce, gli importi esigibili oltre
+   l'esercizio successivo. Sono la base del passivo consolidato; la quota dei mutui in scadenza
+   nell'anno resta nel passivo corrente.
+4. **Crediti verso soci per versamenti ancora dovuti (attivo A)**: non sono un impiego durevole;
+   spesso si portano a riduzione del patrimonio netto.
+
+Altre voci lo schema non le ripartisce per scadenza, e la collocazione è una scelta da dichiarare:
+fondi per rischi e oneri (B), TFR (C), ratei e risconti pluriennali (attivo D, passivo E). Ogni
+scelta sposta il secondario in modo visibile. Nell'esempio, se fra i crediti del circolante ci sono
+150.000 € esigibili oltre l'esercizio, riportarli nell'attivo fisso dopo il consolidamento dà:
+
+<Conto
+  totale="Margine secondario con i crediti oltre l'anno nell'attivo fisso"
+  righe={[
+    ["Patrimonio netto", 800000],
+    ["Passivo consolidato di partenza", 900000],
+    ["Quota del mutuo oltre l'esercizio", 480000],
+    ["Immobilizzazioni", -2000000],
+    ["Crediti del circolante oltre l'esercizio", -150000],
+  ]}
+/>
+
+Una nota utile per il passivo: l'[art. 2427, primo comma, n. 6,
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427)
+chiede in nota integrativa l'ammontare dei debiti di durata residua superiore a cinque anni e dei
+debiti assistiti da garanzie reali. Dice quanto del passivo consolidato è davvero lungo.
+
+## Margine di struttura e capitale circolante netto: perché coincidono
+
+Il margine secondario e il capitale circolante netto sono lo stesso numero visto dai due lati dello
+stato patrimoniale. Se impieghi e fonti si dividono fra durevoli e correnti, ciò che le fonti durevoli
+non usano per le immobilizzazioni finanzia l'attivo corrente. Sull'esempio di partenza:
+
+<Conto
+  totale="Capitale circolante netto"
+  righe={[
+    ["Rimanenze", 700000],
+    ["Liquidità differite", 900000],
+    ["Liquidità immediate", 200000],
+    ["Passivo corrente", -2100000],
+  ]}
+/>
+
+Il risultato è uguale al margine secondario della prima sezione. Se nei propri conti i due numeri
+non tornano, la riclassificazione ha lasciato fuori una voce o l'ha messa da due parti: è il primo
+controllo da fare.
+
+Il margine di tesoreria toglie dall'attivo corrente anche le rimanenze, e dice se il passivo a breve
+è coperto senza vendere il magazzino:
+
+<Conto
+  totale="Margine di tesoreria"
+  righe={[
+    ["Liquidità differite", 900000],
+    ["Liquidità immediate", 200000],
+    ["Passivo corrente", -2100000],
+  ]}
+/>
+
+È la versione in euro del quick ratio, spiegato nella guida sull'[indice di
+liquidità](/guide/indice-di-liquidita).
+
+## Finanziamenti dei soci e leasing: le due voci che spostano il margine
+
+Sono le due voci in cui la stessa impresa può avere margini molto diversi secondo chi fa il conto.
+
+**Finanziamenti dei soci (D.3).** Nello schema dell'art. 2424 sono debiti, e se esigibili oltre
+l'esercizio entrano nel passivo consolidato: contano nel secondario, non nel primario. Alcuni
+analisti li sommano al patrimonio netto per il primario, quando sono postergati. Nelle S.r.l., l'[art. 2467
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2467)
+posterga il rimborso dei finanziamenti dei soci alla soddisfazione degli altri creditori quando
+sono concessi in presenza di «un eccessivo squilibrio dell'indebitamento rispetto al patrimonio
+netto» o in una situazione in cui «sarebbe stato ragionevole un conferimento». La norma non dice
+come si misura quello squilibrio e non rimanda ad alcun indice. Le informazioni per decidere stanno
+nella nota integrativa: l'art. 2427, primo comma, n. 19-bis, chiede i finanziamenti dei soci
+ripartiti per scadenze, con la separata indicazione di quelli con clausola di postergazione.
+
+**Leasing finanziario.** L'art. 2427, primo comma, n. 22, chiede in nota integrativa, per le
+operazioni di locazione finanziaria, il valore attuale dei canoni non scaduti e l'importo al quale i
+beni «sarebbero stati iscritti» se fossero stati considerati immobilizzazioni: nel bilancio d'esercizio,
+la norma presuppone, quindi, che i beni in leasing non siano iscritti fra le
+immobilizzazioni (attivo B) di chi li utilizza. Chi li aggiunge alle immobilizzazioni, con il
+debito residuo fra le fonti, peggiora soprattutto il primario, che non ha fonti di terzi a
+compensare. Anche qui la scelta va scritta accanto al numero, e tenuta uguale negli esercizi.
+
+Nel bilancio abbreviato entrambe le informazioni possono mancare. L'[art. 2435-bis
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis)
+elenca i numeri dell'art. 2427 che la nota integrativa abbreviata deve contenere: c'è il n. 6, per i
+soli debiti e senza ripartizione geografica, ma non ci sono il n. 19-bis né il n. 22. Lo stato
+patrimoniale abbreviato riporta solo le voci con lettere maiuscole e numeri romani, ma tiene la
+separata indicazione di crediti (C.II) e debiti (D) esigibili oltre l'esercizio. Scadenze dei
+finanziamenti dei soci, postergazione e contratti di leasing, in quel caso, vanno chiesti al cliente.
+
+## Esiste un valore di riferimento?
+
+Non esiste un valore fissato da una norma. L'[art. 3, comma 3, lettera a),
+CCII](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3)
+chiede assetti capaci di rilevare squilibri patrimoniali o economico-finanziari «rapportati alle
+specifiche caratteristiche dell'impresa e dell'attività imprenditoriale svolta», senza indicarne
+alcuno. Un primario negativo in un'impresa con impianti pesanti e un primario negativo in una
+società di servizi senza beni strumentali non dicono la stessa cosa.
+
+La regola pratica che si trova nei manuali (secondario positivo, quozienti almeno pari a uno) è una
+convenzione di analisi, non un riferimento normativo. Il confronto che regge è la serie dello stesso
+cliente, con la stessa riclassificazione, negli ultimi tre esercizi: un secondario che passa da
+positivo a negativo dice più di qualunque soglia.
+
+<Nota>
+
+FinBeacon non dà un giudizio sui margini di struttura: le fasce del prodotto riguardano ROS, ROI,
+ROE, PFN/EBITDA e DSCR, e sono soglie prudenziali di FinBeacon, non soglie di legge. Come entrano nel
+punteggio è descritto nel [metodo](/#metodo).
+
+</Nota>
+
+## Perché il margine di struttura non basta per la crisi d'impresa?
+
+Perché è uno stock alla data di chiusura, mentre la norma chiede di guardare avanti. L'art. 3, comma
+3, lettera b), CCII chiede di verificare la sostenibilità dei debiti e le prospettive di continuità
+«almeno per i dodici mesi successivi»: un secondario positivo al 31 dicembre non dice se le rate di
+marzo si pagano. I segnali del comma 4, poi, sono debiti già scaduti (retribuzioni, fornitori,
+esposizioni bancarie, le esposizioni dell'art. 25-novies): un secondario
+negativo per più esercizi è uno dei modi di vederli arrivare, non uno di quei segnali.
+
+Il passo successivo è sui flussi: il piano di tesoreria a sei mesi, spiegato nella guida sul [cash
+flow previsionale](/guide/cash-flow-previsionale).
+
+## Cosa verificare, in quest'ordine
+
+1. **La definizione**: quale margine, quale formula, con il nome scritto accanto.
+2. **L'attivo fisso**: immobilizzazioni B meno crediti B.III.2 entro l'esercizio, più crediti C.II
+   oltre l'esercizio; crediti verso soci (attivo A) a riduzione del patrimonio.
+3. **Il passivo consolidato**: debiti D oltre l'esercizio, collocazione di fondi, TFR e risconti
+   pluriennali dichiarata; debiti oltre cinque anni dalla nota integrativa.
+4. **Finanziamenti dei soci e leasing**: dove sono stati messi, e con quali informazioni (nell'abbreviato,
+   da chiedere al cliente).
+5. **La quadratura**: margine secondario uguale al capitale circolante netto.
+6. **La serie storica** dello stesso cliente, prima di qualunque valore di riferimento.
+7. **I flussi dei dodici mesi successivi**, perché il margine è uno stock e la norma chiede una
+   verifica prospettica.
+
+Come il margine di struttura si legge insieme a redditività, liquidità e debito è spiegato nella
+guida sugli [indici di bilancio](/guide/indici-di-bilancio). Per vedere come FinBeacon mette in un
+giudizio unico redditività, debito e cassa prospettica si può guardare l'[anteprima](/#anteprima) del
+cliente di esempio, oppure [chiedere una demo](/#richiesta).
