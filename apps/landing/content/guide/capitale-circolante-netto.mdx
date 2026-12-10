@@ -1,0 +1,242 @@
+---
+titolo: "Capitale circolante netto: formula, varianti ed esempio"
+descrizione: "Capitale circolante netto finanziario, operativo e commerciale: formule, voci dell'art. 2424 c.c., cosa significa se è negativo e come entra nel cash flow."
+data: 2026-12-12
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "capitale circolante netto"
+fonti:
+  - titolo: "Codice civile, art. 2424 – Contenuto dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice civile, art. 2435-ter – Bilancio delle micro-imprese (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter"
+  - titolo: "Codice della crisi d'impresa e dell'insolvenza, art. 3 – Adeguatezza delle misure e degli assetti (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3"
+  - titolo: "OIC 10 – Rendiconto finanziario (edizione dicembre 2016, in vigore)"
+    url: "https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-10-Rendiconto-finanziario.pdf"
+  - titolo: "OIC 10 – Rendiconto finanziario, bozza per la consultazione (maggio 2026)"
+    url: "https://www.fondazioneoic.eu/wp-content/uploads/2026/05/OIC-10-Rendiconto-finanziario_bozza-in-consultazione.pdf"
+correlati: [margine-di-struttura, indice-di-liquidita, cash-flow-operativo]
+---
+
+Il capitale circolante netto (CCN) è la differenza fra le attività e le passività che si
+trasformano in cassa entro dodici mesi. Ne circolano tre versioni: finanziaria (attivo corrente
+meno passivo corrente), operativa (senza cassa e debiti finanziari) e commerciale (rimanenze più
+crediti verso clienti meno debiti verso fornitori). Nessuna norma ne fissa la formula: va scritta
+accanto al numero.
+
+I testi citati sono quelli vigenti su Normattiva al 10 dicembre 2026: art. 2424 c.c. nel testo in
+vigore dal 1° gennaio 2016, artt. 2435-bis e 2435-ter c.c. come modificati dal D.Lgs. 125/2024 e
+dal D.L. 95/2025, art. 3 del Codice della crisi nel testo in vigore dal 28 settembre 2024. Per
+l'OIC 10 vale l'edizione del dicembre 2016; la bozza di revisione del maggio 2026 è citata come
+tale.
+
+## Come si calcola il capitale circolante netto: le tre formule
+
+Le tre versioni differiscono per ciò che lasciano fuori, e rispondono a domande diverse.
+
+| Versione        | Formula                                                            | Domanda a cui risponde                              |
+| --------------- | ------------------------------------------------------------------ | --------------------------------------------------- |
+| CCN finanziario | Attivo corrente − Passivo corrente                                 | Le attività a breve coprono i debiti a breve?       |
+| CCN operativo   | (Rimanenze + Crediti operativi a breve) − Debiti operativi a breve | Quanta cassa è ferma nella gestione caratteristica? |
+| CCN commerciale | Rimanenze + Crediti verso clienti − Debiti verso fornitori         | Quanto costa finanziare il ciclo acquisto-vendita?  |
+
+Il nome non basta a capire quale si usa: «operativo» indica a volte il secondo, a volte il terzo.
+In una relazione o davanti alla banca conviene scrivere le voci incluse.
+
+Per l'esempio si usa un'impresa commerciale inventata, con le voci a breve già separate da quelle
+oltre l'esercizio:
+
+| Attivo corrente                        | Importo     | Passivo corrente                      | Importo   |
+| -------------------------------------- | ----------- | ------------------------------------- | --------- |
+| Rimanenze                              | 600.000 €   | Debiti verso fornitori                | 900.000 € |
+| Crediti verso clienti                  | 1.100.000 € | Debiti verso banche entro l'esercizio | 500.000 € |
+| Altri crediti operativi (IVA, acconti) | 100.000 €   | Debiti previdenziali, IVA e ritenute  | 150.000 € |
+| Disponibilità liquide                  | 150.000 €   | Altri debiti operativi                | 50.000 €  |
+
+<Conto
+  totale="CCN finanziario"
+  righe={[
+    ["Rimanenze", 600000],
+    ["Crediti verso clienti", 1100000],
+    ["Altri crediti operativi", 100000],
+    ["Disponibilità liquide", 150000],
+    ["Debiti verso fornitori", -900000],
+    ["Debiti verso banche entro l'esercizio", -500000],
+    ["Debiti previdenziali, IVA e ritenute", -150000],
+    ["Altri debiti operativi", -50000],
+  ]}
+/>
+
+<Conto
+  totale="CCN operativo"
+  righe={[
+    ["Rimanenze", 600000],
+    ["Crediti verso clienti", 1100000],
+    ["Altri crediti operativi", 100000],
+    ["Debiti verso fornitori", -900000],
+    ["Debiti previdenziali, IVA e ritenute", -150000],
+    ["Altri debiti operativi", -50000],
+  ]}
+/>
+
+<Conto
+  totale="CCN commerciale"
+  righe={[
+    ["Rimanenze", 600000],
+    ["Crediti verso clienti", 1100000],
+    ["Debiti verso fornitori", -900000],
+  ]}
+/>
+
+La distanza fra il finanziario e l'operativo è la posizione finanziaria a breve: la cassa meno i
+debiti bancari entro l'anno. Qui il finanziario è più basso perché il fido a breve supera la cassa:
+una parte del circolante operativo è pagata dalla banca, non dai fornitori né da fonti a lungo
+termine.
+
+## Quale CCN usa il rendiconto finanziario?
+
+Usa quello operativo, non quello finanziario. L'[OIC
+10](https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-10-Rendiconto-finanziario.pdf)
+definisce le variazioni del capitale circolante netto come variazioni «di rimanenze, crediti,
+debiti, ratei e risconti connesse ai ricavi e oneri di natura operativa» (par. 13, pag. 4): cassa e
+debiti verso banche ne sono fuori, perché sono l'oggetto del rendiconto (par. 9, pag. 3) o
+appartengono all'attività di finanziamento (par. 12, pag. 4). La bozza di revisione del maggio 2026 rende esplicito il nome, «capitale
+circolante netto operativo» (par. 14, pag. 4), e vi include anche gli altri crediti e debiti
+operativi, come i debiti previdenziali e quelli tributari diversi da IRES e IRAP (par. 31, pag. 7).
+
+Nel metodo indiretto contano le variazioni rispetto all'esercizio precedente, con il segno fissato
+dal par. 30 (pagg. 6-7): l'aumento di crediti e rimanenze si sottrae, l'aumento dei debiti verso
+fornitori si somma. Se nell'esercizio precedente l'impresa dell'esempio aveva rimanenze per 550.000
+€, crediti verso clienti per 950.000 € e debiti verso fornitori per 850.000 €:
+
+<Conto
+  totale="Variazione del CCN commerciale nel rendiconto"
+  righe={[
+    ["Incremento delle rimanenze", -50000],
+    ["Incremento dei crediti verso clienti", -150000],
+    ["Incremento dei debiti verso fornitori", 50000],
+  ]}
+/>
+
+Il segno negativo dice che il circolante ha assorbito cassa: ricavi e margini possono essere
+cresciuti, ma una parte non è ancora incassata. È la riga che separa il flusso prima e dopo le
+variazioni del CCN nello schema dell'OIC 10 (Appendice A, pag. 11), spiegata riga per riga nella
+guida sul [cash flow operativo](/guide/cash-flow-operativo).
+
+## Cosa significa un capitale circolante netto negativo?
+
+Dipende da quale dei tre è negativo, e da come ci si è arrivati.
+
+- **CCN finanziario negativo.** Il passivo a breve supera le attività a breve: una parte delle
+  immobilizzazioni è finanziata con debiti che scadono entro l'anno. È lo stesso numero del margine
+  di struttura secondario, letto dal lato degli impieghi; la quadratura è spiegata nella guida sul
+  [margine di struttura](/guide/margine-di-struttura).
+- **CCN commerciale negativo per struttura.** Accade quando i clienti pagano subito e i fornitori a
+  termine: commercio al dettaglio, ristorazione, alcuni servizi in abbonamento. Il ciclo genera cassa
+  invece di assorbirla.
+- **CCN commerciale negativo per tensione.** Lo stesso segno si ottiene smettendo di pagare i
+  fornitori. Il numero migliora mentre l'impresa peggiora.
+
+Per distinguere gli ultimi due casi:
+
+<Conto
+  totale="CCN commerciale di un dettagliante"
+  righe={[
+    ["Rimanenze", 300000],
+    ["Crediti verso clienti", 50000],
+    ["Debiti verso fornitori", -700000],
+  ]}
+/>
+
+Il saldo da solo non dice se quei debiti verso fornitori sono nei termini o scaduti. Lo
+scadenzario sì, ed è lì che entra la norma: l'[art. 3, comma 4, lettera b),
+CCII](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3)
+indica fra i segnali che agevolano la previsione della crisi «l'esistenza di debiti verso fornitori
+scaduti da almeno novanta giorni di ammontare superiore a quello dei debiti non scaduti». Un CCN
+commerciale che scende mentre i debiti verso fornitori crescono più degli acquisti va letto accanto
+a quel segnale, non come un miglioramento.
+
+## Da quali voci dell'art. 2424 c.c. si parte?
+
+Si parte dall'attivo circolante (C) e dai debiti (D), separando il breve dall'oltre l'esercizio. Lo
+schema dell'[art. 2424
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424)
+dà le voci per tutte e tre le versioni:
+
+| Componente                       | Voce dell'art. 2424                                            | Informazione per la scadenza                  |
+| -------------------------------- | -------------------------------------------------------------- | --------------------------------------------- |
+| Rimanenze                        | C.I, numeri 1-5 (compresi gli acconti, C.I.5)                  | nessuna: la rotazione va stimata              |
+| Crediti verso clienti            | C.II.1                                                         | importi esigibili oltre l'esercizio, per voce |
+| Altri crediti                    | C.II.2-5-quater (gruppo, tributari, imposte anticipate, altri) | importi esigibili oltre l'esercizio, per voce |
+| Disponibilità liquide            | C.IV                                                           | —                                             |
+| Debiti verso fornitori           | D.7, ed eventualmente D.8 (debiti rappresentati da titoli)     | importi esigibili oltre l'esercizio, per voce |
+| Acconti da clienti               | D.6                                                            | importi esigibili oltre l'esercizio, per voce |
+| Debiti finanziari                | D.1-D.5 (obbligazioni, soci, banche, altri finanziatori)       | importi esigibili oltre l'esercizio, per voce |
+| Debiti tributari e previdenziali | D.12, D.13                                                     | importi esigibili oltre l'esercizio, per voce |
+
+Tre scelte vanno dichiarate perché lo schema non le risolve. I crediti e i debiti verso società del
+gruppo (C.II.2-5, D.9-11-bis) possono essere commerciali o finanziari: la voce non lo dice. Le
+imposte anticipate (C.II.5-ter) non diventano cassa in un ciclo commerciale. Ratei e risconti
+(attivo D, passivo E) e le attività finanziarie non immobilizzate (C.III) stanno nel CCN finanziario
+solo se chi fa il conto le considera a breve.
+
+## Si può calcolare dal bilancio abbreviato?
+
+Il CCN finanziario sì, quello operativo e quello commerciale no. L'[art. 2435-bis, secondo comma,
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis)
+riduce lo stato patrimoniale alle voci con lettere maiuscole e numeri romani: le rimanenze (C.I)
+restano, ma i crediti (C.II) e i debiti (D) compaiono ciascuno in un unico totale, con la separata
+indicazione degli importi esigibili oltre l'esercizio. Basta per il CCN finanziario, ma non per separare i clienti dagli altri
+crediti né i fornitori dalle banche. La stessa norma consente di comprendere i ratei e risconti
+attivi nei crediti (C.II) e quelli passivi nei debiti (D).
+
+Le micro-imprese seguono gli stessi schemi, per rinvio dell'[art. 2435-ter
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter),
+e come le abbreviate sono esonerate dal rendiconto finanziario. Per il CCN commerciale di questi
+clienti servono il bilancio di verifica o i partitari clienti e fornitori.
+
+## Esiste un valore di riferimento?
+
+No, nessuna norma ne fissa uno. L'[art. 3, comma 3, lettera a),
+CCII](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3)
+chiede assetti capaci di rilevare squilibri «rapportati alle specifiche caratteristiche dell'impresa
+e dell'attività imprenditoriale svolta», senza indicarne la misura: un CCN commerciale negativo è
+normale per un dettagliante e anomalo per un'impresa che vende a credito ad altre imprese.
+
+Il confronto che regge è la serie dello stesso cliente, con la stessa definizione, insieme ai ricavi:
+un CCN commerciale che cresce più del fatturato vuol dire crediti che si allungano o magazzino che si
+accumula. La lettera b) dello stesso comma chiede poi di verificare la sostenibilità dei debiti
+«almeno per i dodici mesi successivi»: il CCN è una fotografia alla chiusura, e i flussi dei mesi
+successivi si leggono nel piano di tesoreria, spiegato nella guida sul [cash flow
+previsionale](/guide/cash-flow-previsionale).
+
+<Nota>
+
+FinBeacon non dà un giudizio sul capitale circolante netto: le fasce del prodotto riguardano ROS,
+ROI, ROE, PFN/EBITDA e DSCR, e sono soglie prudenziali di FinBeacon, non soglie di legge. Come entrano
+nel punteggio è descritto nel [metodo](/#metodo).
+
+</Nota>
+
+## Cosa verificare, in quest'ordine
+
+1. **La definizione**: finanziario, operativo o commerciale, con le voci incluse scritte accanto.
+2. **La scadenza**: crediti C.II e debiti D esigibili oltre l'esercizio fuori dal conto; ratei,
+   risconti e titoli del circolante collocati in modo dichiarato.
+3. **Le voci di gruppo**: crediti e debiti verso controllate, collegate e controllanti divisi fra
+   commerciali e finanziari.
+4. **La quadratura**: CCN finanziario uguale al margine di struttura secondario.
+5. **La variazione** rispetto all'esercizio precedente, con i segni dell'OIC 10, e il suo peso sul
+   cash flow operativo.
+6. **Lo scadenzario fornitori**, se il CCN commerciale scende: debiti scaduti da almeno novanta
+   giorni confrontati con quelli non scaduti (art. 3, comma 4, lettera b), CCII).
+7. **Nel bilancio abbreviato**, clienti e fornitori dal bilancio di verifica.
+
+Come il CCN si legge insieme a current ratio e quick ratio è spiegato nella guida sull'[indice di
+liquidità](/guide/indice-di-liquidita), e il quadro completo degli indici nella guida sugli [indici
+di bilancio](/guide/indici-di-bilancio). Per vedere come FinBeacon mette in un giudizio unico
+redditività, debito e cassa prospettica si può guardare l'[anteprima](/#anteprima) del cliente di
+esempio, oppure [chiedere una demo](/#richiesta).
