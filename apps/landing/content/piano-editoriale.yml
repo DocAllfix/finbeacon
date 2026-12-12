@@ -903,7 +903,7 @@ voci:
     link_interni: ["indici-di-bilancio"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: margine-di-struttura
     data: 2026-12-09
     verifica: "Esempio solo con <Conto>."
@@ -941,8 +941,18 @@ voci:
     link_interni: ["indici-di-bilancio", "cash-flow-operativo"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: capitale-circolante-netto
+    data: 2026-12-12
     verifica: "Esempio solo con <Conto>."
+    note: >
+      Fonti lette il 10/12/2026: artt. 2424, 2435-bis (secondo comma) e 2435-ter c.c., art. 3, commi
+      3 e 4, CCII (Normattiva, testo vigente); OIC 10 (dicembre 2016), parr. 9, 12, 13, 29, 30 e
+      Appendice A (pagg. 3, 4, 6-7, 11); bozza OIC 10 (maggio 2026), parr. 14 e 31 (pagg. 4, 6-7).
+      Nessun valore di riferimento attribuito a norme; nessun documento CNDCEC citato; nessuna soglia
+      del DSCR. Aggiunti i link alla guida da margine-di-struttura, indici-di-bilancio e
+      indice-di-liquidita. Quando escono dso-giorni-incasso e l'OIC 10 definitivo, aggiornare la
+      sezione sul rendiconto e collegare i giorni di incasso.
 
   - id: oneri-finanziari-ebitda
     calendario: M3-W1-01
