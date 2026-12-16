@@ -1,0 +1,217 @@
+---
+titolo: "Oneri finanziari su EBITDA e copertura degli interessi"
+descrizione: "Come si calcolano oneri finanziari su EBITDA e copertura degli interessi dalla voce C.17 dell'art. 2425 c.c., cosa cambia con il leasing e cosa guarda la banca."
+data: 2026-12-16
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "oneri finanziari su ebitda"
+fonti:
+  - titolo: "Codice civile, art. 2425 – Contenuto del conto economico (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2425"
+  - titolo: "Codice civile, art. 2426 – Criteri di valutazione (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426"
+  - titolo: "Codice civile, art. 2427 – Contenuto della nota integrativa (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice della crisi d'impresa e dell'insolvenza, art. 3 – Adeguatezza delle misure e degli assetti (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3"
+  - titolo: "ABE (EBA), Orientamenti in materia di concessione e monitoraggio dei prestiti, EBA/GL/2020/06, 29 maggio 2020 (versione italiana)"
+    url: "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/Translations/886685/Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring_COR_IT.pdf"
+  - titolo: "CNDCEC, Nozione di Ebitda e Posizione Finanziaria Netta (PFN) per fini valutativi e negoziali, documento di ricerca, marzo 2024"
+    url: "https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf"
+correlati: [ebitda, pfn-ebitda, ebitda-ebit-mol]
+---
+
+Il rapporto oneri finanziari su EBITDA divide gli interessi e gli altri oneri finanziari (voce
+C.17 dell'art. 2425 c.c.) per il margine operativo lordo, e dice quanta parte del margine se ne va
+in interessi. La copertura degli interessi è il rapporto rovesciato: quante volte l'EBITDA
+contiene gli oneri. Nessuna norma ne fissa formula o soglia.
+
+I testi citati sono quelli vigenti su Normattiva al 14 dicembre 2026: artt. 2425, 2426 e 2427 c.c.
+nel testo in vigore dal 1° gennaio 2016, art. 2435-bis c.c. nel testo in vigore dal 10 agosto 2025,
+art. 3 del Codice della crisi nel testo in vigore dal 28 settembre 2024.
+
+## Come si calcola il rapporto oneri finanziari su EBITDA?
+
+Si prende la voce C.17 del conto economico e la si divide per l'EBITDA dello stesso esercizio. Lo
+schema dell'[art. 2425 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2425)
+chiama la voce «interessi e altri oneri finanziari, con separata indicazione di quelli verso
+imprese controllate e collegate e verso controllanti». L'EBITDA, invece, nello schema non c'è: si
+ricostruisce partendo dalla differenza fra valore e costi della produzione (A − B), come spiegato
+nella [guida sull'EBITDA](/guide/ebitda).
+
+Per l'esempio si usa il cliente di esempio di FinBeacon, con un importo di oneri finanziari
+inventato per questa guida:
+
+<Rapporto
+  nome="Oneri finanziari su EBITDA"
+  num={["Interessi e altri oneri finanziari (C.17)", 95000]}
+  den={["EBITDA", 480000]}
+  formato="%"
+  didascalia="Meccanica Ardesia S.r.l., cliente di esempio con dati inventati; gli oneri finanziari sono aggiunti per questa guida. Il conto lo fa FinBeacon, non chi scrive."
+/>
+
+Si esprime di solito in percentuale. Più è alta, meno margine resta per le imposte, gli
+investimenti e il rimborso della quota capitale dei finanziamenti, che il rapporto non vede.
+
+### Lordi o netti?
+
+La voce C.17 contiene gli oneri lordi. Lo schema mette accanto, nella stessa sezione C, i
+proventi da partecipazioni (C.15), gli altri proventi finanziari (C.16) e gli utili e perdite su
+cambi (C.17-bis). C'è chi sottrae i proventi della voce C.16 e chi aggiunge le perdite su cambi:
+sono scelte di analisi, nessuna sbagliata in sé, che vanno scritte accanto al numero. Se il
+rapporto finisce in una relazione o in una pratica di fido, chi lo legge deve sapere se il
+numeratore è C.17 da sola o un saldo.
+
+## Come si calcola l'indice di copertura degli interessi (ICR)?
+
+Si rovescia il rapporto: EBITDA diviso oneri finanziari. Il risultato si legge in «volte»: quante
+volte il margine operativo lordo contiene gli interessi dell'anno. Sotto 1 il margine non basta a
+pagarli. Sugli stessi importi di prima:
+
+<Rapporto
+  nome="Copertura degli interessi su EBITDA"
+  num={["EBITDA", 480000]}
+  den={["Interessi e altri oneri finanziari (C.17)", 95000]}
+  formato="x"
+  didascalia="Meccanica Ardesia S.r.l., cliente di esempio con dati inventati; gli oneri finanziari sono aggiunti per questa guida. Il conto lo fa FinBeacon, non chi scrive."
+/>
+
+In rete circola anche la versione con il risultato operativo (A − B, l'EBIT) al
+numeratore. Dà un valore più basso, perché il margine ha già pagato ammortamenti e
+accantonamenti. Sullo stesso cliente:
+
+<Rapporto
+  nome="Copertura degli interessi su EBIT"
+  num={["Risultato operativo (A − B)", 210000]}
+  den={["Interessi e altri oneri finanziari (C.17)", 95000]}
+  formato="x"
+  didascalia="Meccanica Ardesia S.r.l., cliente di esempio con dati inventati; gli oneri finanziari sono aggiunti per questa guida. Il conto lo fa FinBeacon, non chi scrive."
+/>
+
+Le due versioni misurano cose diverse e non si confrontano fra loro. Le differenze fra EBIT ed
+EBITDA nello schema dell'art. 2425 sono nella [guida su EBITDA, EBIT e MOL](/guide/ebitda-ebit-mol).
+
+| Indicatore                       | Formula        | Come si legge                                  |
+| -------------------------------- | -------------- | ---------------------------------------------- |
+| Oneri finanziari su EBITDA       | C.17 / EBITDA  | Quota del margine assorbita dagli interessi    |
+| Copertura degli interessi        | EBITDA / C.17  | Volte in cui il margine contiene gli oneri     |
+| Copertura su risultato operativo | (A − B) / C.17 | Come sopra, dopo ammortamenti e accantonamenti |
+
+## Dove si trovano gli oneri finanziari nel bilancio?
+
+Il punto di partenza è sempre la voce C.17, ma da sola non dice tutto il costo del debito. Tre
+informazioni sono in nota integrativa, e due di queste mancano nel bilancio abbreviato.
+
+1. **La ripartizione per tipo di debito.** L'[art. 2427 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427),
+   primo comma, n. 12, chiede la suddivisione degli interessi e altri oneri finanziari della voce
+   C.17 «relativi a prestiti obbligazionari, a debiti verso banche, e altri». È il dato che separa
+   gli interessi bancari da quelli verso soci, fornitori o altri finanziatori.
+2. **Gli oneri capitalizzati.** L'[art. 2426 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426),
+   n. 1, consente di aggiungere al costo delle immobilizzazioni «gli oneri relativi al
+   finanziamento della fabbricazione, interna o presso terzi». L'art. 2427, n. 8, chiede di
+   indicare l'ammontare degli oneri finanziari imputati nell'esercizio ai valori dell'attivo,
+   distintamente per ogni voce. È la parte del costo del debito portata a incremento del valore
+   dei beni: va guardata quando si confrontano esercizi con e senza investimenti in corso.
+3. **Il leasing finanziario.** L'art. 2427, n. 22, chiede un prospetto con, fra l'altro, «l'onere
+   finanziario effettivo» attribuibile ai contratti e riferibile all'esercizio. Nel bilancio
+   civilistico quel costo non sta in C.17: sta nei canoni, fra i costi della produzione (voce B.8,
+   godimento di beni di terzi).
+
+Il bilancio abbreviato cambia il quadro. L'[art. 2435-bis c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis)
+elenca le informazioni dell'art. 2427 che la nota integrativa abbreviata deve dare: c'è il n. 8,
+non ci sono il n. 12 e il n. 22. Per una società in forma abbreviata la ripartizione degli
+interessi e la quota di interessi dei leasing vanno chieste al cliente: dal bilancio depositato
+non si ricavano.
+
+<Nota>
+  Nel bilancio abbreviato la voce C.17 non si può raggruppare con altre (l'art. 2435-bis ammette il
+  raggruppamento di C.16.b e C.16.c, non di C.17): il numeratore c'è sempre. Mancano invece il
+  dettaglio per tipo di debito e gli interessi impliciti nei canoni di leasing.
+</Nota>
+
+## Leasing: perché lo stesso debito cambia il rapporto?
+
+Riclassificare il leasing sposta il costo da sopra a sotto l'EBITDA, e muove sia il numeratore sia
+il denominatore. Il documento di ricerca del CNDCEC su [EBITDA e PFN](https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf)
+(marzo 2024) descrive il meccanismo per l'impostazione dell'IFRS 16: il costo per godimento di
+beni di terzi si divide in una quota di ammortamento e in una quota di interessi implicita nel
+contratto, e l'EBITDA aumenta di un importo equivalente al costo escluso (pag. 16, numerazione
+stampata). Lo stesso documento avverte che così l'EBITDA perde valore come stima della cassa
+generata, perché i canoni hanno «una ricaduta finanziaria immediata» (pag. 13).
+
+Per il rapporto degli oneri finanziari, l'effetto è doppio: il numeratore cresce della quota di
+interessi del leasing, il denominatore cresce di tutto il canone. Con gli importi del prospetto
+dell'art. 2427, n. 22, gli oneri finanziari diventano:
+
+<Conto
+  totale="Oneri finanziari con il leasing"
+  righe={[
+    ["Interessi e altri oneri finanziari (C.17)", 95000],
+    ["Onere finanziario effettivo dei leasing (art. 2427, n. 22)", 15000],
+  ]}
+/>
+
+Il rapporto va poi rifatto con l'EBITDA riclassificato, che non contiene più i canoni. Quale delle
+due versioni usare dipende da chi legge e da cosa dice il contratto; conta che sia la stessa in
+tutti gli esercizi confrontati e che sia dichiarata.
+
+## Quale rapporto guarda la banca, e con quale soglia?
+
+Nessuna delle norme citate in questa guida fissa un valore minimo di copertura degli interessi.
+Gli [orientamenti ABE (EBA) del 29 maggio 2020](https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/Translations/886685/Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring_COR_IT.pdf)
+(EBA/GL/2020/06) nominano l'indicatore in tre punti, e in nessuno danno un numero:
+
+| Dove, negli orientamenti                                 | Cosa dicono                                                                                                                              |
+| -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Par. 38, lett. b), e Allegato 1, n. 15 (pagg. 11-12, 62) | Fra gli elementi dei criteri di concessione del credito alle imprese: «limiti accettabili per il rapporto di copertura degli interessi»  |
+| Par. 267 (pag. 57)                                       | Il monitoraggio delle clausole finanziarie dei contratti comprende coefficienti come il rapporto di copertura degli interessi            |
+| Allegato 3, n. 21 (pag. 69)                              | L'«interest coverage ratio» è fra le metriche per i prestiti alle imprese, accanto a debito gravato da interessi/EBITDA (n. 10, pag. 68) |
+
+La soglia, quindi, non è negli orientamenti: la stabilisce la singola banca nelle proprie politiche del credito, e quando è un
+impegno del cliente la si legge nella clausola del contratto di finanziamento. È lì che va
+cercata anche la formula: gli orientamenti non dicono se la copertura si calcola su EBITDA o su
+EBIT, né se gli oneri sono lordi o netti. Prima di commentare il dato con il cliente, conviene
+rifare il conto con la definizione del contratto, non con quella del manuale.
+
+## Il rapporto basta per dire se il debito è sostenibile?
+
+No: guarda solo gli interessi e solo il passato. Il rapporto ignora la quota capitale delle rate e
+misura un esercizio già chiuso. L'[art. 3 del Codice della
+crisi](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3),
+comma 3, lettera b), chiede invece che gli assetti consentano di «verificare la sostenibilità dei
+debiti e le prospettive di continuità aziendale almeno per i dodici mesi successivi». La lettera
+a) aggiunge che gli squilibri si rilevano «rapportati alle specifiche caratteristiche
+dell'impresa»: un criterio di lettura, non una soglia.
+
+Per il peso del debito sul margine, accanto agli oneri finanziari va letto il rapporto
+[PFN/EBITDA](/guide/pfn-ebitda); per la tenuta di cassa dei prossimi mesi serve un indicatore che
+metta insieme interessi e quota capitale. È il DSCR, il rapporto fra flusso di cassa e servizio
+del debito, che il motore di FinBeacon calcola così sul cliente di esempio:
+
+<Formula chiave="dscr" />
+
+Il servizio del debito comprende la quota capitale dei finanziamenti e gli interessi. Non è una
+voce del bilancio: quando FinBeacon importa un bilancio XBRL, lo segnala come dato mancante e
+mostra l'importo della voce C.17 come aiuto per stimarlo. La versione prospettica a sei mesi si
+può provare con lo [strumento di calcolo gratuito](/strumenti/calcolo-dscr-prospettico).
+
+## Cosa verificare, in quest'ordine
+
+1. **Il numeratore**: voce C.17 da sola, oppure al netto dei proventi di C.16 e con C.17-bis,
+   scritto accanto al rapporto.
+2. **Il denominatore**: EBITDA o risultato operativo (A − B), con la definizione di EBITDA
+   dichiarata.
+3. **Gli oneri fuori da C.17**: interessi capitalizzati (art. 2427, n. 8) e onere finanziario dei
+   leasing (n. 22, che nel bilancio abbreviato va chiesto al cliente).
+4. **La ripartizione per tipo di debito** (art. 2427, n. 12): quanta parte degli interessi è
+   bancaria.
+5. **La definizione del contratto**, se il cliente ha una clausola sulla copertura degli
+   interessi: si rifà il conto con quella.
+6. **La coerenza fra esercizi**: stesse scelte ogni anno, altrimenti l'andamento non significa
+   niente.
+7. **Il confronto con PFN/EBITDA e con il DSCR**, prima di parlare di sostenibilità del debito.
+
+Come FinBeacon mette insieme redditività, debito e cassa prospettica in un giudizio unico è nel
+[metodo](/#metodo); per vederlo sui clienti dello studio si può [chiedere una demo](/#richiesta).

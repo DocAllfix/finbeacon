@@ -941,7 +941,7 @@ voci:
     link_interni: ["indici-di-bilancio", "cash-flow-operativo"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: capitale-circolante-netto
     data: 2026-12-12
     verifica: "Esempio solo con <Conto>."
@@ -974,8 +974,20 @@ voci:
     link_interni: ["ebitda", "pfn-ebitda"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: oneri-finanziari-ebitda
+    data: 2026-12-16
     verifica: "Esempi solo con <Rapporto>. Nessuna soglia bancaria senza fonte."
+    note: >
+      Fonti lette il 14/12/2026: artt. 2425 (sezione C, voci C.15-C.17-bis), 2426 (n. 1), 2427 (primo
+      comma, nn. 8, 12 e 22) e 2435-bis c.c., art. 3, comma 3, CCII (Normattiva, testo vigente);
+      orientamenti EBA/GL/2020/06 in italiano, par. 38 lett. b) (pagg. 11-12), par. 267 (pag. 57),
+      Allegato 1 n. 15 (pag. 62), Allegato 3 nn. 10, 14 e 21 (pagg. 68-69); documento CNDCEC su
+      EBITDA e PFN (marzo 2024), pagg. 13 e 16 (numerazione stampata). Nessuna soglia bancaria né di
+      legge: nessuna fonte primaria letta la contiene. L'«indice di sostenibilità degli oneri
+      finanziari» del documento CNDCEC sugli indici dell'allerta (ottobre 2019) non è citato: il
+      14/12/2026 commercialisti.it rispondeva 403 con CAPTCHA. Quando il documento si legge,
+      aggiungere una sezione. Nessuna soglia del DSCR citata.
 
   - id: indice-indebitamento
     calendario: M3-W1-02
