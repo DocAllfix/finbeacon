@@ -974,7 +974,7 @@ voci:
     link_interni: ["ebitda", "pfn-ebitda"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: oneri-finanziari-ebitda
     data: 2026-12-16
     verifica: "Esempi solo con <Rapporto>. Nessuna soglia bancaria senza fonte."
@@ -1009,8 +1009,20 @@ voci:
     link_interni: ["indici-di-bilancio", "pfn-ebitda"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: indice-di-indebitamento
+    data: 2026-12-19
     verifica: 'Esempio solo con <Rapporto formato="x">.'
+    note: >
+      Fonti lette il 17/12/2026: artt. 2412 (commi 1, 2, 3 e 5, testo in vigore dal 27/03/2024), 2424
+      (passivo), 2467 (secondo comma) e 2545-quinquies (commi 2, 4 e 5) c.c., art. 3, commi 3 e 4, e
+      art. 25-novies, comma 1, CCII (Normattiva, testo vigente); orientamenti EBA/GL/2020/06 in
+      italiano, par. 182 (pag. 40), Allegato 1 nn. 17-18 (pag. 62), Allegato 3 nn. 6, 7 (pag. 68) e
+      37 (pag. 69). Nessuna soglia generale di legge: la regola «superiore a 2» è presentata come
+      convenzione. L'«indice di adeguatezza patrimoniale» e l'«indice di indebitamento previdenziale e
+      tributario» del documento CNDCEC sugli indici dell'allerta (ottobre 2019) non sono citati: il
+      17/12/2026 commercialisti.it rispondeva 404/500 e il documento circola solo in copie di terzi.
+      Quando si legge, aggiungere una sezione. Nessuna soglia del DSCR citata.
 
   - id: ebitda-adjusted
     calendario: M3-W2-01
