@@ -1,0 +1,238 @@
+---
+titolo: "Indice di indebitamento e leverage finanziario: formule e limiti"
+descrizione: "Indice di indebitamento e leverage: le formule in uso, l'effetto leva sul ROE, i limiti del codice civile per S.p.A. e cooperative, la leva della banca."
+data: 2026-12-19
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "indice di indebitamento"
+fonti:
+  - titolo: "Codice civile, art. 2424 – Contenuto dello stato patrimoniale (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424"
+  - titolo: "Codice civile, art. 2412 – Limiti all'emissione (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2412"
+  - titolo: "Codice civile, art. 2467 – Finanziamenti dei soci (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2467"
+  - titolo: "Codice civile, art. 2545-quinquies – Diritto agli utili e alle riserve dei soci cooperatori (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2545quinquies"
+  - titolo: "Codice della crisi d'impresa e dell'insolvenza, art. 3 (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3"
+  - titolo: "EBA, Orientamenti in materia di concessione e monitoraggio dei prestiti (EBA/GL/2020/06), versione italiana"
+    url: "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/Translations/886685/Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring_COR_IT.pdf"
+correlati: [indici-di-bilancio, pfn-ebitda, ros-roi-roe, margine-di-struttura]
+---
+
+L'indice di indebitamento rapporta i mezzi di terzi al patrimonio netto; il leverage finanziario
+rapporta il capitale investito al patrimonio netto, ed è sempre l'indice di indebitamento più uno.
+Nessuna norma fissa una formula o un valore massimo valido per tutte le imprese: i riferimenti
+numerici del codice civile citati qui riguardano le obbligazioni delle S.p.A. e i dividendi delle
+cooperative.
+
+I testi di legge citati sono quelli vigenti su Normattiva al 17 dicembre 2026: art. 2424 c.c. nel
+testo in vigore dal 1° gennaio 2016, art. 2412 c.c. nel testo in vigore dal 27 marzo 2024, art.
+2467 c.c. nel testo in vigore dal 15 agosto 2020, art. 2545-quinquies c.c. nel testo in vigore dal
+14 gennaio 2005, art. 3 del Codice della crisi nel testo in vigore dal 28 settembre 2024.
+
+## Come si calcola l'indice di indebitamento?
+
+Si calcola dividendo una misura del debito per il patrimonio netto, ma la misura del debito cambia
+da un manuale all'altro. Prima di confrontare due numeri va controllato che abbiano lo stesso
+numeratore.
+
+| Indice                              | Formula                               | Cosa misura                                              |
+| ----------------------------------- | ------------------------------------- | -------------------------------------------------------- |
+| Leverage (leva finanziaria)         | Capitale investito / Patrimonio netto | Quanto capitale l'impresa impiega per ogni euro dei soci |
+| Indice di indebitamento complessivo | Mezzi di terzi / Patrimonio netto     | Tutte le fonti esterne, debiti operativi compresi        |
+| Indice di indebitamento finanziario | Debiti finanziari / Patrimonio netto  | Solo il debito che paga interessi                        |
+| Indebitamento a breve termine       | Passivo corrente / Patrimonio netto   | La parte delle fonti esterne che scade entro l'anno      |
+| Indice di autonomia (equity ratio)  | Patrimonio netto / Totale attivo      | La quota dell'attivo finanziata dai soci                 |
+
+Per l'esempio si usa un'impresa inventata, con lo stato patrimoniale già riclassificato: capitale
+investito (totale attivo) di 3.000.000 €, patrimonio netto di 750.000 €, mezzi di terzi di
+2.250.000 €, di cui debiti finanziari per 1.400.000 €.
+
+<Rapporto
+  nome="Leverage"
+  num={["Capitale investito", 3000000]}
+  den={["Patrimonio netto", 750000]}
+  formato="x"
+/>
+
+<Rapporto
+  nome="Indice di indebitamento complessivo"
+  num={["Mezzi di terzi", 2250000]}
+  den={["Patrimonio netto", 750000]}
+  formato="x"
+/>
+
+<Rapporto
+  nome="Indice di indebitamento finanziario"
+  num={["Debiti finanziari", 1400000]}
+  den={["Patrimonio netto", 750000]}
+  formato="x"
+/>
+
+<Rapporto
+  nome="Indice di autonomia finanziaria"
+  num={["Patrimonio netto", 750000]}
+  den={["Totale attivo", 3000000]}
+  formato="%"
+/>
+
+I quattro riquadri guardano lo stesso passivo da angolazioni diverse. La differenza fra il primo e il
+secondo è esattamente uno, perché il capitale investito è patrimonio netto più mezzi di terzi.
+Quella fra il secondo e il terzo è il peso dei debiti operativi (fornitori, debiti tributari e
+previdenziali, TFR, fondi): un indice complessivo alto con un indice finanziario basso descrive
+un'impresa che si finanzia soprattutto con i fornitori, non con le banche.
+
+## Leverage finanziario: perché amplifica il ROE
+
+Il leverage amplifica il rendimento dei soci quando la gestione rende più di quanto costa il
+debito. Lo dice un'identità algebrica, non una norma: se il ROI si calcola sul capitale investito
+netto (patrimonio netto più debiti finanziari) e i è il costo medio del debito (oneri finanziari su
+debiti finanziari), il rendimento del patrimonio prima di imposte e componenti straordinari è
+
+**ROE ante imposte = ROI + (ROI − i) × Debiti finanziari / Patrimonio netto**
+
+Se il ROI supera il costo del debito, ogni euro di debito in più alza il ROE; se il ROI scende
+sotto il costo del debito, lo stesso indebitamento lo abbassa, e tanto di più quanto più alto è il
+rapporto. La leva lavora nei due sensi: è il motivo per cui un'impresa molto indebitata vede
+crollare il ROE al primo anno di margini in calo. La formula vale solo con definizioni coerenti:
+se il ROI si calcola sul totale attivo, i debiti verso fornitori entrano nel capitale ma non pagano
+interessi espliciti, e l'uguaglianza non torna.
+
+La scomposizione moltiplicativa del ROE, con la leva come fattore e il conto fatto sul cliente di
+esempio di FinBeacon, è nella guida su [ROS, ROI e ROE](/guide/ros-roi-roe).
+
+## Quando l'indice di indebitamento è troppo alto?
+
+Non c'è un valore fissato dalla legge per le imprese in generale. La regola pratica che si legge
+nei manuali e nelle ricerche («indice di indebitamento superiore a 2») è una convenzione di analisi,
+non un riferimento normativo. Tre articoli del codice civile mettono in relazione debito e
+patrimonio, e solo due contengono un numero.
+
+| Norma                                    | Cosa dice                                                                                                                                                                   | A chi si applica                              |
+| ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| Art. 2467, secondo comma, c.c.           | Il finanziamento dei soci è postergato se concesso quando risulta «un eccessivo squilibrio dell'indebitamento rispetto al patrimonio netto»                                 | S.r.l.; nessun indice indicato                |
+| Art. 2545-quinquies, secondo comma, c.c. | Dividendi, acquisto di quote proprie e assegnazione di riserve divisibili solo se il rapporto tra patrimonio netto e «complessivo indebitamento» è «superiore ad un quarto» | Cooperative, salvo quelle con azioni quotate  |
+| Art. 2412, primo comma, c.c.             | Obbligazioni per somma non eccedente «il doppio del capitale sociale, della riserva legale e delle riserve disponibili» dell'ultimo bilancio approvato                      | S.p.A., con le eccezioni dei commi successivi |
+
+**Art. 2467 c.c.** L'[articolo](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2467)
+lega la postergazione all'«eccessivo squilibrio», da valutare «anche in considerazione del tipo di
+attività esercitata dalla società», ma non dice come si misura. L'indice di indebitamento è lo
+strumento naturale per documentarlo; la soglia, però, la sceglie chi analizza, e va motivata sul
+settore.
+
+**Art. 2545-quinquies c.c.** È un [rapporto patrimoniale con una soglia di
+legge](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2545quinquies).
+Il quarto comma usa lo stesso rapporto al contrario: se è inferiore a un quarto, le riserve
+divisibili spettanti al socio che esce si assegnano con strumenti finanziari liberamente
+trasferibili. La norma non definisce il «complessivo indebitamento»: leggerlo come totale dei mezzi
+di terzi è la scelta più prudente, ma va dichiarata. Sull'esempio:
+
+<Rapporto
+  nome="Patrimonio netto / complessivo indebitamento"
+  num={["Patrimonio netto", 750000]}
+  den={["Mezzi di terzi", 2250000]}
+  formato="x"
+/>
+
+Il risultato del riquadro si confronta con un quarto. Il rapporto è l'inverso dell'indice di
+indebitamento complessivo: una cooperativa che tiene sotto controllo il secondo tiene sotto
+controllo anche il primo.
+
+**Art. 2412 c.c.** Il [limite](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2412)
+non riguarda tutto il debito, solo le obbligazioni, e i sindaci ne attestano il rispetto. Non si
+applica, fra l'altro, alle obbligazioni destinate a investitori professionali soggetti a vigilanza
+prudenziale (secondo comma), a quelle garantite da ipoteca di primo grado fino a due terzi del
+valore degli immobili (terzo comma) e a quelle quotate o destinate solo a investitori professionali
+(quinto comma).
+
+## Che leva guarda la banca?
+
+Per la banca «leva finanziaria» spesso non è il rapporto con il patrimonio netto, ma con l'EBITDA.
+Gli orientamenti EBA sulla concessione e il monitoraggio dei prestiti
+([EBA/GL/2020/06](https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/Translations/886685/Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring_COR_IT.pdf),
+versione italiana) usano le due accezioni in punti diversi:
+
+| Punto degli orientamenti          | Cosa dice                                                                                                                       |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Par. 182 (pag. 40)                | Nelle operazioni a leva, la leva finanziaria è «il rapporto tra il debito totale» e l'EBITDA                                    |
+| Allegato 1, nn. 17 e 18 (pag. 62) | Le politiche del credito alle imprese fissano «limiti accettabili» per il coefficiente di leva e per il debt-to-equity          |
+| Allegato 3, nn. 6 e 7 (pag. 68)   | Fra le metriche per i prestiti alle imprese: equity ratio (capitale proprio/attività totali) e debt-to-equity «a lungo termine» |
+| Allegato 3, n. 37 (pag. 69)       | Per leveraged finance e finanza di progetto: coefficiente di leva finanziaria (debito totale/EBITDA)                            |
+
+Gli orientamenti chiedono alla banca di fissare dei limiti, ma non li fissano: i valori sono nelle
+politiche del credito di ciascuna banca e, quando diventano un impegno del cliente, nelle clausole
+del contratto di finanziamento. È lì che va letta anche la definizione di debito usata. Davanti a
+una banca, quindi, conviene preparare due numeri: il rapporto con il patrimonio netto e il rapporto
+con l'EBITDA, spiegato nella guida su [PFN/EBITDA](/guide/pfn-ebitda).
+
+## Da quali voci si parte, e quali scelte cambiano il numero?
+
+Si parte dal passivo dell'[art. 2424
+c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2424):
+il patrimonio netto (A) al denominatore; al numeratore dell'indice complessivo i debiti (D),
+insieme a fondi (B), TFR (C) e ratei e risconti (E). Lo schema indica per ogni voce dei debiti gli importi esigibili oltre
+l'esercizio successivo, ed è da lì che si separa il debito a breve.
+
+Quattro scelte spostano il risultato, e vanno scritte accanto al numero:
+
+1. **Debiti finanziari**: di solito obbligazioni (D.1, D.2), debiti verso soci per finanziamenti
+   (D.3), verso banche (D.4) e verso altri finanziatori (D.5); i debiti verso controllate,
+   collegate e controllanti (D.9-D.11-bis) solo se di natura finanziaria.
+2. **Finanziamenti dei soci**: sono debiti nello schema, ma se postergati alcuni analisti li
+   sommano al patrimonio. Con 200.000 € di finanziamenti dei soci compresi nei debiti finanziari
+   dell'esempio, toglierli dal numeratore dà:
+
+<Conto
+  totale="Debiti finanziari verso terzi"
+  righe={[
+    ["Debiti finanziari", 1400000],
+    ["Finanziamenti dei soci", -200000],
+  ]}
+/>
+
+3. **Debiti tributari e previdenziali (D.12, D.13)**: entrano nell'indice complessivo, non in quello
+   finanziario. Quando sono scaduti, però, contano in un altro modo: l'[art. 3, comma 4, lettera d),
+   CCII](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art3)
+   indica fra i segnali di crisi le esposizioni verso INPS, INAIL, Agenzia delle entrate e Agenzia
+   delle entrate-Riscossione previste dall'art. 25-novies, comma 1. Lì conta lo scaduto, non il
+   rapporto con il patrimonio.
+4. **Patrimonio netto negativo o vicino a zero**: l'indice perde significato, perché il
+   denominatore cambia segno o tende a zero. In quel caso si legge l'equity ratio, che resta
+   leggibile, e si guarda prima la copertura delle perdite.
+
+<Nota>
+
+FinBeacon non dà un giudizio sull'indice di indebitamento: le fasce del prodotto riguardano
+ROS, turnover, ROI, ROE, PFN/EBITDA e DSCR, e sono soglie prudenziali di FinBeacon, non soglie di legge. Come
+entrano nel punteggio è descritto nel [metodo](/#metodo).
+
+</Nota>
+
+## Perché l'indice di indebitamento non basta per la crisi d'impresa?
+
+Perché è uno stock alla data di chiusura e non dice quando il debito scade. L'art. 3, comma 3,
+CCII chiede assetti che rilevino gli squilibri patrimoniali «rapportati alle specifiche
+caratteristiche dell'impresa» (lettera a) e che verifichino la sostenibilità dei debiti «almeno per
+i dodici mesi successivi» (lettera b). Lo stesso indice può descrivere un mutuo a dieci anni o un
+fido a revoca: per distinguerli servono la struttura delle scadenze, spiegata nella guida sul
+[margine di struttura](/guide/margine-di-struttura), e i flussi del piano di tesoreria.
+
+## Cosa verificare, in quest'ordine
+
+1. **La formula**: leverage, indice complessivo, finanziario o a breve, con il nome scritto
+   accanto al numero.
+2. **Il patrimonio netto**: positivo e significativo; se no, equity ratio e copertura delle perdite.
+3. **Il perimetro dei debiti finanziari**: voci D.1-D.5, posizione dei rapporti infragruppo.
+4. **I finanziamenti dei soci**: postergati o no, e dove sono stati messi.
+5. **I limiti che valgono per quel cliente**: art. 2545-quinquies per le cooperative, art. 2412
+   per le S.p.A. che emettono obbligazioni, clausole dei contratti di finanziamento.
+6. **La leva sull'EBITDA**, se il documento va alla banca.
+7. **La serie storica** dello stesso cliente con la stessa riclassificazione, prima di qualunque
+   valore di riferimento.
+
+Come l'indebitamento si legge insieme a redditività, liquidità e cassa è spiegato nella guida sugli
+[indici di bilancio](/guide/indici-di-bilancio). Per vedere come FinBeacon mette in un giudizio
+unico redditività, debito e cassa prospettica si può guardare l'[anteprima](/#anteprima) del
+cliente di esempio, oppure [chiedere una demo](/#richiesta).
