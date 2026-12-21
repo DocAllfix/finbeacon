@@ -1,0 +1,233 @@
+---
+titolo: "EBITDA adjusted e normalizzato: cosa si rettifica e come"
+descrizione: "Dall'EBITDA di bilancio all'EBITDA adjusted: le rettifiche indicate dal CNDCEC, dove trovarle in nota integrativa, il leasing e la riconciliazione."
+data: 2026-12-23
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "ebitda adjusted"
+fonti:
+  - titolo: "CNDCEC, documento di ricerca «Nozione di Ebitda e Posizione Finanziaria Netta (PFN) per fini valutativi e negoziali», marzo 2024"
+    url: "https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf"
+  - titolo: "Codice civile, art. 2427 – Contenuto della nota integrativa (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice civile, art. 2435-ter – Bilancio delle micro-imprese (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter"
+  - titolo: "OIC 12 – Composizione e schemi del bilancio d'esercizio (testo aggiornato agli emendamenti del 18 marzo 2024)"
+    url: "https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-12-Composizione-e-schemi-del-bilancio.pdf"
+  - titolo: "ESMA, Orientamenti sugli indicatori alternativi di performance (ESMA/2015/1415it)"
+    url: "https://www.esma.europa.eu/sites/default/files/library/2015/10/2015-esma-1415it.pdf"
+correlati: [ebitda, pfn-ebitda, ebitda-margin]
+---
+
+L'EBITDA adjusted (o normalizzato) è l'EBITDA di bilancio depurato dei costi e ricavi che non si
+ripeteranno: plusvalenze da cessioni, contenziosi, indennizzi, costi di riorganizzazione. Nella
+definizione citata dal CNDCEC si riaggiungono anche i canoni di leasing finanziario e si
+correggono le operazioni con parti correlate fuori mercato. Nessuna norma lo definisce: chi lo
+presenta deve elencare ogni rettifica.
+
+## EBITDA adjusted, normalizzato e reported: che differenza c'è?
+
+Adjusted e normalizzato sono la stessa cosa. Il documento di ricerca del CNDCEC del marzo 2024
+riporta la definizione di «Ebitda normalizzato» tratta da un contratto di compravendita e precisa
+che è «anche definito "Ebitda adjusted" oppure "Ebitda underlying"»
+([CNDCEC, pag. 8](https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf)).
+
+Il punto di partenza, l'EBITDA _reported_, è quello costruito dalle voci dell'art. 2425 c.c.: la
+differenza A − B più ammortamenti e svalutazioni delle immobilizzazioni (B.10.a, B.10.b, B.10.c),
+come spiegato nella [guida sull'EBITDA](/guide/ebitda). L'adjusted cambia lo scopo: secondo il
+CNDCEC, quando l'EBITDA si usa a fini negoziali «viene esaltata la capacità dell'Ebitda di
+esprimere la "normale generazione di cassa"» (pag. 8). Non misura più l'esercizio così com'è
+andato, ma un esercizio tipico.
+
+## Come si calcola l'EBITDA adjusted?
+
+Si parte dall'EBITDA di base e si applicano tre gruppi di rettifiche. La definizione riportata dal
+CNDCEC (pag. 8) è questa:
+
+**EBITDA adjusted = EBITDA + canoni di leasing finanziario (B.8) ± rettifiche per operazioni «non
+conformi al mercato» con parti correlate ± ricavi o costi inusuali e non ricorrenti**
+
+Le rettifiche vanno in tutte e due le direzioni. Un ricavo non ricorrente (una plusvalenza, un
+indennizzo) si toglie e abbassa l'EBITDA; un costo non ricorrente si riaggiunge e lo alza. Un
+adjusted sempre più alto del reported, anno dopo anno, è il primo segnale da controllare.
+
+### Un esempio dal bilancio al numero rettificato
+
+Con importi inventati, prima l'EBITDA di base dalle voci del conto economico:
+
+<Conto
+  totale="EBITDA (definizione base)"
+  righe={[
+    ["Differenza tra valore e costi della produzione (A − B)", 310000],
+    ["B.10.a Ammortamento delle immobilizzazioni immateriali", 40000],
+    ["B.10.b Ammortamento delle immobilizzazioni materiali", 150000],
+  ]}
+/>
+
+Poi le stesse righe con le rettifiche, ciascuna con la voce di bilancio da cui viene: la
+plusvalenza e l'indennizzo stanno in A.5, le spese legali in B.7, i canoni di leasing e l'affitto
+pagato alla società del socio in B.8.
+
+<Conto
+  totale="EBITDA adjusted"
+  righe={[
+    ["Differenza tra valore e costi della produzione (A − B)", 310000],
+    ["B.10.a Ammortamento delle immobilizzazioni immateriali", 40000],
+    ["B.10.b Ammortamento delle immobilizzazioni materiali", 150000],
+    ["Plusvalenza dalla cessione di un ramo d'azienda (A.5)", -90000],
+    ["Indennizzo assicurativo per un sinistro (A.5)", -35000],
+    ["Spese legali di un contenzioso chiuso nell'anno (B.7)", 25000],
+    ["Canoni di leasing finanziario (B.8)", 60000],
+    ["Affitto alla società del socio, quota sopra il mercato (B.8)", 20000],
+  ]}
+/>
+
+Il confronto fra i due riquadri è la riconciliazione: chi riceve il numero rettificato deve poter
+rifare il percorso riga per riga.
+
+## Cosa si rettifica nell'EBITDA adjusted?
+
+Il CNDCEC elenca le rettifiche in uso nella prassi delle compravendite, raggruppate in quattro
+famiglie (pagg. 8-11). La tabella le riassume con le pagine del documento.
+
+| Famiglia                                     | Esempi indicati dal CNDCEC                                                                                                                                                                                                                                                                             | Pag.  |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- |
+| Ricavi e costi inusuali e non ricorrenti     | plusvalenze e minusvalenze da cessione di rami di attività e relativi costi accessori; svalutazioni, rivalutazioni e riprese di valore; indennizzi assicurativi o contrattuali; contributi pubblici da norme temporanee; costi di operazioni straordinarie e di riorganizzazione; contenziosi legali; sopravvenienze di rilievo | 8-9   |
+| Imprese familiari                            | costi discrezionali (rappresentanza, sponsorizzazioni, liberalità); spese dell'imprenditore e della famiglia; compensi e bonus fuori mercato; stipendi a familiari non strategici; affitti di immobili dell'imprenditore lontani dal mercato                                                              | 9     |
+| Voci della definizione base riconsiderate    | lavori interni capitalizzati in modo ricorrente; quota annua del risconto sui contributi pubblici; svalutazione crediti sostituita da una perdita «normale» in percentuale dei ricavi; accantonamenti specifici e non ripetibili                                                                          | 9-10  |
+| Rettifiche da due diligence                  | svalutazioni di crediti o rimanenze mancanti; accantonamenti ricorrenti non fatti (garanzia prodotti, indennità suppletiva di clientela); costi di struttura da normalizzare; compensi degli amministratori sotto o sopra le attese                                                                      | 10-11 |
+
+Molte rettifiche delle ultime due famiglie **abbassano** l'EBITDA: togliere i lavori interni
+capitalizzati o la quota di risconto dei contributi, aggiungere svalutazioni e accantonamenti
+mancanti, normalizzare i costi di struttura (una rettifica «normalmente negativa», pag. 11).
+L'esempio 2 del documento rettifica in più
+e in meno un EBITDA su due esercizi, con costi privati non pertinenti, un costo dell'energia
+anomalo, una fattura registrata fuori competenza (tolta da un anno e aggiunta all'altro) e
+rimborsi assicurativi tolti come proventi non ricorrenti (pagg. 25-26).
+
+Sull'ultima famiglia il CNDCEC avverte che si tratta di elementi negoziali, con «una rilevanza
+specifica caso per caso» (pag. 11): non esiste un elenco chiuso di rettifiche ammesse.
+
+## EBITDA adjusted e leasing: perché si riaggiungono i canoni?
+
+I canoni di leasing finanziario si riaggiungono per coerenza con la posizione finanziaria netta,
+non perché siano costi non monetari. Il CNDCEC spiega che la PFN include il debito residuo dei
+contratti di leasing finanziario e che, senza la rettifica, il leasing verrebbe contato due volte:
+come minore generazione di cassa e come maggiore debito (pag. 8).
+
+La regola vale quindi in coppia. Nell'esempio 1.1 del documento i canoni riaggiunti all'EBITDA
+si accompagnano al debito residuo verso la società di leasing aggiunto alla PFN (pagg. 23-24). Chi
+riaggiunge i canoni senza portare il debito residuo nella PFN migliora tutti e due i numeri.
+
+Il dato si trova in nota integrativa: l'[art. 2427 c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2427),
+primo comma, n. 22, chiede un prospetto con il valore attuale delle rate non scadute e l'onere
+finanziario effettivo dell'esercizio. Il n. 22 non è fra le informazioni richieste nel bilancio
+abbreviato dall'[art. 2435-bis c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis):
+in quel caso i contratti vanno chiesti al cliente.
+
+Per chi applica gli IAS/IFRS il problema si pone al contrario. Con l'IFRS 16 i canoni di affitto e
+noleggio sono sostituiti da ammortamenti e oneri finanziari, quindi l'EBITDA migliora già in
+bilancio, ma secondo il CNDCEC perde valore come stima della cassa del periodo (pagg. 12-13).
+
+## Dove si trovano le rettifiche nel bilancio?
+
+Il primo posto da leggere è il punto 13 della nota integrativa. L'art. 2427 c.c., primo comma,
+n. 13, chiede «l'importo e la natura dei singoli elementi di ricavo o di costo di entità o
+incidenza eccezionali». Secondo l'[OIC 12](https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-12-Composizione-e-schemi-del-bilancio.pdf)
+l'informazione serve a «apprezzare il risultato economico privo di elementi» non ripetibili, con
+esempi come picchi di vendite o acquisti, cessioni di immobilizzazioni, ristrutturazioni e
+operazioni straordinarie (par. 115, pag. 29).
+
+È la cosa più vicina a un EBITDA normalizzato che il bilancio contenga, con un limite che l'OIC
+dichiara: il concetto di eccezionalità «prescinde dall'appartenenza del fatto aziendale
+all'attività ordinaria», e il n. 13 non va letto come un recupero della vecchia sezione
+straordinaria (Motivazioni, parr. 6-7, pag. 62). Un costo ricorrente ma di importo insolito può
+quindi comparire lì; un costo non ricorrente ma piccolo può mancare.
+
+| Rettifica                                   | Dove cercarla                                                    | Fonte                                       |
+| ------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------- |
+| Componenti eccezionali                      | nota integrativa, punto 13                                       | art. 2427, primo comma, n. 13 c.c.          |
+| Plusvalenze non finanziarie                 | voce A.5                                                         | OIC 12, par. 56, lett. b) (pag. 13)         |
+| Minusvalenze e sopravvenienze passive       | voce B.14                                                        | OIC 12, par. 84, lett. a) e b) (pag. 19)    |
+| Operazioni con parti correlate fuori mercato | nota integrativa, punto 22-bis                                   | art. 2427, primo comma, n. 22-bis c.c.      |
+| Leasing finanziario                         | nota integrativa, punto 22 (solo bilancio ordinario)             | art. 2427, primo comma, n. 22 c.c.          |
+
+Nel bilancio abbreviato i punti 13 e 22-bis restano obbligatori, il secondo con le limitazioni
+consentite (art. 2435-bis c.c.). Le
+micro-imprese invece sono esonerate dalla nota integrativa quando in calce allo stato
+patrimoniale riportano le informazioni dei numeri 9 e 16 dell'art. 2427
+([art. 2435-ter c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter)):
+per loro ogni rettifica si documenta con le carte del cliente, non con il bilancio.
+
+## Quando è legittimo usare l'EBITDA adjusted?
+
+Per le imprese non quotate non c'è una disciplina specifica: l'EBITDA stesso, ricorda il CNDCEC,
+«non è statuito da alcuno standard setter» (pag. 3). Il riferimento più preciso sono gli [orientamenti ESMA sugli indicatori alternativi di performance](https://www.esma.europa.eu/sites/default/files/library/2015/10/2015-esma-1415it.pdf),
+rivolti agli emittenti di valori mobiliari ammessi a un mercato regolamentato e a chi redige un
+prospetto, e non applicabili al bilancio (par. 1 e nota 1, pagg. 1-2). Fra i
+loro esempi di indicatori alternativi ci sono proprio gli «utili al lordo degli oneri una tantum»
+e l'EBITDA (par. 18, pag. 7).
+
+I principi che chiedono servono anche a uno studio che prepara un dossier per la banca o per un
+acquirente:
+
+1. **Definire** l'indicatore, le sue componenti e la base di calcolo (par. 20, pag. 7).
+2. **Riconciliare** con il dato di bilancio più vicino, spiegando separatamente ogni rettifica
+   significativa (par. 26, pag. 8).
+3. **Non chiamare non ricorrente ciò che si ripete**: gli elementi che hanno inciso sul passato e
+   incideranno sul futuro, «come i costi di ristrutturazione o le perdite di valore», raramente
+   sono non ricorrenti (par. 25, pag. 8).
+4. **Non dare più risalto** all'indicatore rettificato che ai dati di bilancio (par. 35, pag. 9).
+5. **Affiancare gli esercizi precedenti**, riconciliati allo stesso modo (parr. 37-38, pag. 9).
+6. **Tenere la definizione stabile nel tempo** e, se cambia, spiegare perché e rifare i
+   comparativi (par. 41, pag. 10).
+
+<Nota>
+  Un EBITDA adjusted senza la riconciliazione riga per riga con il conto economico non si può
+  verificare. Davanti alla banca vale quanto il prospetto che lo accompagna.
+</Nota>
+
+## EBITDA adjusted e PFN: come restano coerenti?
+
+Ogni rettifica all'EBITDA va guardata insieme alla PFN, perché la stessa voce non deve pesare due
+volte. Il CNDCEC lo applica, oltre che al leasing, a tre casi:
+
+- **accantonamenti specifici** (per esempio una causa legale): si tolgono dall'EBITDA e la stima
+  dell'esborso va in PFN; quelli ricorrenti, come la garanzia sui prodotti, restano nell'EBITDA
+  (pag. 10);
+- **TFR trattenuto in azienda** (imprese sotto i 50 dipendenti che non lo versano alla Tesoreria
+  INPS): o si sterilizza
+  l'accantonamento nell'EBITDA e si aggiunge il TFR maturato alla PFN, o si lascia l'EBITDA com'è e
+  il TFR resta fuori dalla PFN, in alternativa (pag. 12);
+- **fondo indennità suppletiva di clientela**: stessa logica, con la differenza che l'esborso è
+  meno certo (pag. 12).
+
+Il motivo è pratico: i due numeri finiscono nello stesso rapporto. In FinBeacon l'EBITDA è un
+dato che inserisce lo studio, con l'impostazione che sceglie, e il motore lo usa per il rapporto
+con la posizione finanziaria netta.
+
+<Formula chiave="gi" />
+
+Se l'EBITDA inserito è adjusted, anche la PFN deve seguire la stessa impostazione; come si legge
+il rapporto è nella [guida su PFN/EBITDA](/guide/pfn-ebitda), e l'effetto delle rettifiche sul
+margine percentuale si vede con l'[EBITDA margin](/guide/ebitda-margin).
+
+## Cosa verificare, in quest'ordine
+
+1. **L'EBITDA di partenza**: la definizione base (A − B più B.10.a, B.10.b, B.10.c) e
+   l'impostazione scelta su B.10.d, B.12 e B.13, scritta.
+2. **Il punto 13 della nota integrativa**: ogni componente eccezionale, con importo e voce di
+   conto economico (di solito A.5 e B.14).
+3. **I punti 22 e 22-bis**: leasing finanziario e operazioni con parti correlate fuori mercato.
+4. **Le rettifiche in diminuzione**: crediti e rimanenze non svalutati, accantonamenti ricorrenti
+   mancanti, compensi fuori mercato.
+5. **La prova del «non ricorrente»**: la stessa voce compare negli esercizi precedenti? Se sì,
+   non si rettifica.
+6. **La coerenza con la PFN**: leasing, accantonamenti specifici e TFR contati una volta sola.
+7. **La riconciliazione**: un prospetto dal reported all'adjusted, con gli esercizi precedenti
+   rettificati con la stessa definizione.
+
+Per come FinBeacon mette insieme EBITDA, debito, redditività e cassa prospettica in un giudizio
+unico si può guardare il [metodo](/#metodo), oppure [chiedere una demo](/#richiesta).
