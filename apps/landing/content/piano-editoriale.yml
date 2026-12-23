@@ -1009,7 +1009,7 @@ voci:
     link_interni: ["indici-di-bilancio", "pfn-ebitda"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: indice-di-indebitamento
     data: 2026-12-19
     verifica: 'Esempio solo con <Rapporto formato="x">.'
@@ -1040,8 +1040,19 @@ voci:
     link_interni: ["ebitda"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: ebitda-adjusted
+    data: 2026-12-23
     verifica: "Esempio solo con <Conto>."
+    note: >
+      Fonti lette il 21/12/2026: documento CNDCEC su EBITDA e PFN (marzo 2024), pagg. 3, 8-13, 23-26
+      (numerazione stampata); artt. 2427 (primo comma, nn. 13, 22 e 22-bis), 2435-bis e 2435-ter c.c.
+      (Normattiva, testo vigente); OIC 12, parr. 56, 84 e 115 (pagg. 13, 19, 29) e Motivazioni,
+      parr. 6-7 (pag. 62); orientamenti ESMA/2015/1415it, parr. 1, 18, 20, 25, 26, 35, 37-38, 41
+      (pagg. 1-10). Le query secondarie da autocompletamento del 21/12 («ebitda adjusted come si
+      calcola», «leasing», «vs reported», «ebitda normalizzato significato») sono coperte nei titoli.
+      Nessuna soglia del DSCR citata. I PIV 2026 (qualità dell'EBITDA) non sono citati: il testo
+      definitivo non è stato letto; quando si legge, valutare un aggiornamento.
 
   - id: discounted-cash-flow
     calendario: M3-W2-02
