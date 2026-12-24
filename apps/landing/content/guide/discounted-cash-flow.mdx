@@ -1,0 +1,277 @@
+---
+titolo: "Discounted cash flow: il metodo DCF spiegato per lo studio"
+descrizione: "Come funziona il metodo DCF, quali flussi si scontano e a che tasso, il valore terminale secondo i PIV e dove il DCF entra nel bilancio con l'OIC 9."
+data: 2026-12-26
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "discounted cash flow"
+fonti:
+  - titolo: "OIV, Principi Italiani di Valutazione 2026 – Exposure draft (dicembre 2025)"
+    url: "https://www.fondazioneoiv.it/wp-content/uploads/2025/12/ED-PRINCIPI-ITALIANI-DI-VALUTAZIONE-2026-1-1.pdf"
+  - titolo: "OIV, PIV – Principi Italiani di Valutazione, edizione 2026 (pagina di presentazione)"
+    url: "https://www.fondazioneoiv.it/piv/"
+  - titolo: "OIC 9 – Svalutazioni per perdite durevoli di valore delle immobilizzazioni materiali e immateriali (dicembre 2016, emendamenti del 9 giugno 2022)"
+    url: "https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-9-Svalutazioni-per-perdite-durevoli_ult-agg-genn-22.pdf"
+  - titolo: "Codice civile, art. 2426 – Criteri di valutazioni (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426"
+  - titolo: "Codice civile, art. 2435-bis – Bilancio in forma abbreviata (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis"
+  - titolo: "Codice civile, art. 2437-ter – Criteri di determinazione del valore delle azioni (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2437ter"
+  - titolo: "Codice civile, art. 2473 – Recesso del socio (Normattiva)"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2473"
+  - titolo: "Borsa Italiana, Glossario finanziario – Discounted Cash Flow"
+    url: "https://www.borsaitaliana.it/borsa/glossario/discounted-cash-flow.html"
+correlati: [free-cash-flow, cash-flow-previsionale, pfn-ebitda]
+---
+
+Il discounted cash flow (DCF) stima il valore di un'azienda come valore attuale dei flussi di
+cassa attesi: quelli del piano, anno per anno, più un valore terminale per gli anni successivi,
+scontati a un tasso coerente con il rischio di quei flussi. Nella variante asset side si scontano
+i flussi per tutti i finanziatori e poi si sottrae il debito finanziario.
+
+## Come funziona il metodo DCF
+
+Il DCF è una valutazione di tipo finanziario: attualizza i flussi di cassa che l'azienda rende
+disponibili. I [Principi Italiani di Valutazione](https://www.fondazioneoiv.it/wp-content/uploads/2025/12/ED-PRINCIPI-ITALIANI-DI-VALUTAZIONE-2026-1-1.pdf)
+lo descrivono in due varianti, asset side sui free cash flow to firm ed equity side sui free cash
+flow to equity, e chiedono di considerare i flussi sia nella fase evolutiva sia in quella di
+stabilizzazione di lungo periodo (par. III.1.35, pag. 64).
+
+Nella variante asset side il conto si fa in quattro passaggi:
+
+1. si stimano i flussi di cassa operativi di ciascun anno del piano;
+2. si stima il valore terminale, cioè il valore dei flussi oltre l'ultimo anno di piano;
+3. si divide ogni flusso per (1 + tasso) elevato al numero di anni che lo separano dalla data
+   della valutazione, e si sommano i risultati: è il valore del capitale investito operativo;
+4. si sottrae il valore di mercato delle passività finanziarie e si aggiunge il valore delle
+   attività accessorie, stimate a parte: è il valore del capitale proprio (par. III.1.53 e
+   III.1.55, pagg. 67-68).
+
+| Variante    | Flussi scontati                         | Tasso                                        | Risultato diretto                 |
+| ----------- | --------------------------------------- | -------------------------------------------- | --------------------------------- |
+| Asset side  | FCFF, unlevered: prescindono dal debito | costo medio ponderato del capitale (WACC)    | valore del capitale investito     |
+| Equity side | FCFE: dopo il servizio del debito       | costo dei mezzi propri, struttura effettiva  | valore del capitale proprio       |
+
+La coerenza fra flussi e tasso è il punto su cui i PIV insistono: i flussi equity side dipendono
+dalla struttura finanziaria effettiva, quelli unlevered ne prescindono e si scontano in genere a
+un costo del capitale che considera una struttura finanziaria media di riferimento (par. III.1.51,
+pag. 67).
+
+### Quando il DCF è il metodo giusto
+
+Quando l'azienda ha un piano pluriennale. Per i PIV le valutazioni finanziarie sono «di elezione»
+se l'azienda ha adottato un piano in vista di specifici obiettivi di risultato (par. III.1.36,
+pag. 64), e l'individuazione dei flussi da trattare con il DCF «richiede la disponibilità di un
+piano aziendale» (par. III.1.37). Per un'azienda in situazione stabilizzata, i PIV indicano come
+metodo di elezione quello reddituale, perché lì i flussi di reddito coincidono con quelli di cassa
+(par. III.1.32, pag. 63).
+
+## Quali flussi si scontano
+
+Nella variante asset side si scontano i flussi operativi dopo le imposte e dopo gli investimenti,
+prima degli interessi. Lo schema più diffuso parte dal risultato operativo, toglie le imposte
+calcolate su di esso, aggiunge ammortamenti e accantonamenti e considera la variazione del capitale
+fisso e del circolante, come nel [glossario di Borsa Italiana](https://www.borsaitaliana.it/borsa/glossario/discounted-cash-flow.html).
+I PIV, nelle valutazioni reddituali asset side, parlano di risultato operativo al netto delle
+imposte che l'azienda pagherebbe se non fosse indebitata (par. III.1.31, pag. 63): le imposte
+sono quelle di un'azienda senza debiti, non quelle effettive.
+
+Importi inventati, per un anno di piano:
+
+<Conto
+  totale="Flusso di cassa operativo unlevered (FCFF) dell'anno"
+  righe={[
+    ["Risultato operativo (EBIT) dell'anno di piano", 620000],
+    ["Imposte figurative sul risultato operativo", -150000],
+    ["Ammortamenti", 210000],
+    ["Investimenti in immobilizzazioni", -240000],
+    ["Aumento del capitale circolante netto operativo", -60000],
+  ]}
+/>
+
+Il riquadro mostra un anno; il DCF ne richiede uno per ogni anno del piano, ciascuno scontato al
+proprio numero di anni. Come si passa dal rendiconto OIC 10 al FCFF e al FCFE, e perché gli
+interessi pagati cambiano il risultato, è nella [guida sul free cash flow](/guide/free-cash-flow).
+
+### Il piano va letto prima di scontarlo
+
+Il DCF vale quanto il piano su cui poggia. Per i PIV chi valuta si esprime sulla ragionevolezza
+complessiva del piano, considerando fra l'altro gli scostamenti fra le previsioni passate e i
+consuntivi, la ragionevolezza delle ipotesi e la sostenibilità dei risultati, con «adeguato
+scetticismo professionale» verso l'informazione prospettica di fonte interna (par. III.1.16, pag.
+60). Se il piano si scosta molto dai risultati storici senza discontinuità rilevanti, vanno capite
+le ragioni (par. III.1.17, pagg. 60-61). Se dal cliente arriva solo il conto economico previsionale,
+anche lo sviluppo patrimoniale e finanziario va ricostruito (par. III.1.24, pag. 62): senza
+investimenti e circolante non c'è flusso di cassa.
+
+## A che tasso si scontano i flussi
+
+A un tasso coerente con i flussi che sconta e con la loro crescita, scelto e motivato caso per
+caso. I PIV chiedono di indicare il percorso seguito, le fonti usate e le ragioni delle scelte, e
+di dare un'indicazione della ragionevolezza del tasso (par. III.1.44, pag. 66). I criteri indicati
+sono il CAPM per il costo dei mezzi propri, il modello di Modigliani-Miller per il WACC e metodi
+misti con premi per rischi specifici (par. III.1.45, pag. 66).
+
+Questi criteri danno un costo del capitale che vale solo per **flussi medi attesi**. Il piano del
+management riflette di norma lo scenario più probabile, che coincide con la media solo se gli
+scenari alternativi sono simmetrici ed equiprobabili; se lo scenario più probabile è anche il più
+favorevole, i flussi medi attesi sono più bassi di quelli di piano (par. III.1.45). Da qui la
+composizione del tasso indicata dai PIV (par. III.1.21, pagg. 61-62):
+
+| Componente del tasso                | Quando si aggiunge                                                 |
+| ----------------------------------- | ------------------------------------------------------------------ |
+| Costo del capitale                  | sempre: tasso privo di rischio più premio per il rischio d'impresa |
+| Premio per il rischio di execution  | solo se i flussi sono proiezioni, fondate su ipotesi senza riscontro |
+| Premio per il rischio di scenario   | solo se i flussi dipendono da uno scenario specifico               |
+
+Per start-up, aziende in rapida crescita, in crisi o in turnaround, i flussi di piano si fondano
+di solito su uno scenario di successo e non si possono scontare al solo costo del capitale: il
+tasso va corretto in aumento per il rischio di insuccesso (par. III.1.46, pag. 66). Nel WACC la
+struttura finanziaria si prende a valori di mercato, non contabili (par. III.1.50, pag. 67).
+
+<Nota>
+Questa guida non indica tassi né premi: i PIV chiedono di dichiarare fonti e ragioni di ogni scelta
+(par. III.1.44) e di scegliere tasso privo di rischio, premio per il rischio di mercato e beta
+coerenti con il contesto, il mercato e l'azienda da valutare (par. III.1.49, pag. 67).
+</Nota>
+
+## Il valore terminale: dove il DCF sbaglia più spesso
+
+Il valore terminale può avere un peso elevato sul valore finale, specie quando il flusso a regime è
+molto superiore a quello corrente (par. III.1.38): è lì che i PIV concentrano le avvertenze. Il valore dell'azienda non può dipendere dal numero di anni coperti dal piano, come
+accadrebbe applicando in modo meccanico l'attualizzazione a flussi in crescita (par. III.1.37, pag.
+64). La stima va fondata su un flusso sostenibile di lungo periodo, tenendo conto della ciclicità,
+di un tasso di crescita coerente con i fondamentali, degli investimenti necessari a sostenerlo e
+dell'erosione dei vantaggi competitivi (par. III.1.38, pagg. 64-65).
+
+La formula di uso comune capitalizza il flusso sostenibile come rendita perpetua crescente: flusso
+dell'anno successivo all'ultimo di piano diviso per (tasso − crescita), poi scontato come l'ultimo
+anno di piano. Il glossario di Borsa Italiana la presenta come alternativa alla rendita a rate
+costanti, secondo l'ipotesi sulla redditività dopo il piano. I PIV segnalano proprio l'errore più
+frequente nel numeratore: stimare il flusso di lungo periodo come flusso dell'ultimo anno di piano
+moltiplicato per la crescita (par. III.1.38). Se l'ultimo anno è di picco, o se mancano gli
+investimenti che quella crescita richiede, il valore terminale eredita l'errore.
+
+Due controlli suggeriti dai PIV:
+
+1. **Orizzonte**: l'assunzione di vita illimitata va verificata nel caso specifico; se non è
+   fondata, si dichiarano i criteri per delimitare la vita utile (par. III.1.13, pag. 60).
+2. **Riscontro con i multipli**: un confronto con una stima sui moltiplicatori di società
+   confrontabili, opportunamente scelte, può servire da controllo (par. III.1.38).
+
+## Il DCF nel bilancio: il valore d'uso dell'OIC 9
+
+Lo studio incontra il DCF anche fuori dalle perizie, nel test di impairment. L'[art. 2426, primo
+comma, n. 3, c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426)
+impone di iscrivere al minor valore l'immobilizzazione durevolmente di valore inferiore a quello
+determinato con i numeri 1) e 2), cioè il costo al netto degli ammortamenti; il minor valore non si mantiene se ne vengono meno i motivi, salvo per l'avviamento.
+L'[OIC 9](https://www.fondazioneoic.eu/wp-content/uploads/2026/01/2016-12-OIC-9-Svalutazioni-per-perdite-durevoli_ult-agg-genn-22.pdf)
+misura quel valore come valore recuperabile, il maggiore fra valore d'uso e fair value al netto dei
+costi di vendita, e definisce il valore d'uso come valore attuale dei flussi di cassa attesi
+(par. 5 e 6, pag. 4).
+
+Il valore d'uso dell'OIC 9 è un DCF con regole proprie, diverse da quelle di una valutazione
+d'azienda:
+
+| Elemento              | Valutazione d'azienda (PIV)                                     | Valore d'uso (OIC 9)                                                                     |
+| --------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Piano                 | il piano aziendale, di cui si valuta la ragionevolezza          | gli ultimi piani approvati dall'organo amministrativo, in linea tendenziale fino a cinque anni (par. 23) |
+| Crescita oltre il piano | coerente con i fondamentali (III.1.38)                        | stabile o decrescente, non oltre la crescita media di lungo termine, salvo giustificazione (par. 23) |
+| Flussi esclusi        | –                                                               | finanziamenti, pagamenti o rimborsi fiscali, investimenti non ancora impegnati (par. 24) |
+| Miglioramenti         | se sono nel piano, con il relativo rischio nel tasso o nei flussi | esclusi: ristrutturazioni non impegnate e ottimizzazione del rendimento (par. 25)        |
+| Tasso                 | coerente con i flussi (III.1.44)                                | al lordo delle imposte; tasso implicito di mercato o WACC della società (par. 26)        |
+
+I paragrafi 22-26 sono alle pagg. 7-8. In nota integrativa vanno indicati l'orizzonte della stima
+analitica dei flussi, il tasso di crescita dei flussi ulteriori e il tasso di attualizzazione
+(par. 37, pag. 11).
+
+### Le società minori e l'approccio senza attualizzazione
+
+Per le società di minori dimensioni l'OIC 9 consente di non applicare i paragrafi 16-28 e di usare
+la capacità di ammortamento: ricavi meno costi non attualizzati, senza remunerazione del capitale
+(par. 30, pagg. 8-9; Motivazioni, par. 10 e 15, pagg. 20-21). Le Motivazioni riferiscono la scelta
+alle società che redigono il bilancio abbreviato e alle micro-imprese (par. 5, pag. 19). Il par.
+30, nel testo aggiornato al 2022, indica però limiti di 4,4 milioni di attivo e 8,8 milioni di
+ricavi, mentre l'[art. 2435-bis c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis)
+vigente fissa 5,5 e 11 milioni: per un cliente che sta fra le due coppie di limiti, la scelta
+dell'approccio va motivata.
+
+## Quando la legge chiede una stima che guarda al futuro
+
+Nessuna norma del codice civile impone il DCF, ma alcune chiedono una stima che tenga conto delle
+prospettive. Nel recesso da una S.p.A. il valore di liquidazione delle azioni lo determinano gli
+amministratori, sentiti il collegio sindacale e il revisore, «tenuto conto della consistenza
+patrimoniale della società e delle sue prospettive reddituali, nonché dell'eventuale valore di
+mercato delle azioni» ([art. 2437-ter, secondo comma, c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2437ter));
+lo statuto può stabilire criteri diversi (quarto comma). Nella S.r.l. il rimborso è in proporzione
+del patrimonio sociale, determinato tenendo conto del suo valore di mercato, e in caso di disaccordo
+decide la relazione giurata di un esperto nominato dal tribunale
+([art. 2473, terzo comma, c.c.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2473)).
+
+In entrambi i casi il metodo va scelto e spiegato. I PIV chiedono di evitare più metodi che non
+esprimono un percorso razionale: la media di risultati divergenti, o un intervallo molto ampio, non
+è una conclusione (par. III.1.12, pagg. 59-60).
+
+### Dal valore operativo al valore delle quote
+
+Importi inventati. Il primo è il valore del capitale investito operativo già ottenuto dal DCF,
+dato come ipotesi di partenza:
+
+<Conto
+  totale="Valore del capitale proprio"
+  righe={[
+    ["Valore del capitale investito operativo (DCF asset side)", 5400000],
+    ["Debiti finanziari, a valore di mercato", -2100000],
+    ["Attività accessorie stimate a parte, al netto delle imposte", 450000],
+  ]}
+/>
+
+Le attività accessorie (immobili non strumentali, liquidità in eccesso, attività fiscali) si
+valutano autonomamente e al netto dei carichi fiscali che si sosterrebbero cedendole (par. III.1.53
+e III.1.54, pagg. 67-68). Per una quota di minoranza il valore pro-rata può richiedere sconti,
+per esempio per la mancanza di liquidità (par. III.3.5 e III.3.11, pagg. 71-72).
+
+## Il DCF per un'impresa in crisi
+
+Per i PIV un'impresa in crisi è quella con un concreto rischio di non sopravvivenza. La stima può
+riflettere nei flussi due scenari, continuità e liquidazione, oppure tenere il solo scenario di
+continuità e catturare il rischio nel tasso (par. III.2.5, pag. 69). Tre peculiarità cambiano il
+DCF: il valore dell'attivo non è indipendente dalla struttura finanziaria, il piano di
+ristrutturazione dipende da uno scenario specifico, e i benefici fiscali delle perdite pregresse
+spesso non sono recuperabili dall'impresa da sola. Se il valore di mercato del debito è inferiore
+al nominale per il rischio di insolvenza, la stima dell'attivo deve riflettere quel rischio (par.
+III.1.56, pag. 68).
+
+Il DCF misura un valore, non la tenuta di cassa dei prossimi mesi. Per quella serve il
+[cash flow previsionale](/guide/cash-flow-previsionale), mese per mese, con il servizio del
+debito; per il peso del debito rispetto alla redditività, la [guida su PFN/EBITDA](/guide/pfn-ebitda).
+
+## Quale testo dei PIV si cita
+
+I paragrafi citati qui sono quelli dell'exposure draft dei PIV 2026 (dicembre 2025). Sul
+[sito dell'OIV](https://www.fondazioneoiv.it/piv/), consultato il 24 dicembre 2026, il testo
+definitivo risulta varato, con applicazione dal 1° gennaio 2027, ma è consultabile e non
+scaricabile: prima di citare un paragrafo in una relazione di stima, va riscontrata la numerazione
+sul testo definitivo.
+
+## Cosa verificare, in quest'ordine
+
+1. **Lo scopo della stima**: perizia, recesso, impairment OIC 9. Cambiano regole su flussi, tasso
+   e orizzonte.
+2. **Il piano**: chi l'ha approvato, quanti anni copre, come si sono comportate le previsioni
+   passate rispetto ai consuntivi, se c'è anche lo sviluppo patrimoniale.
+3. **I flussi**: FCFF o FCFE, imposte figurative o effettive, investimenti e circolante di ogni
+   anno.
+4. **Il tasso**: coerente con i flussi, con fonti e data per ogni componente; premi aggiuntivi se
+   il piano è una proiezione o dipende da uno scenario.
+5. **Il valore terminale**: flusso sostenibile, crescita motivata, investimenti coerenti con la
+   crescita, peso sul totale, riscontro con i multipli.
+6. **Il passaggio al capitale proprio**: debiti finanziari a valore di mercato, attività accessorie
+   al netto delle imposte, eventuali sconti di minoranza.
+7. **Il testo di riferimento**: PIV definitivi per le stime dal 2027; OIC 9 e nota integrativa
+   per il bilancio.
+
+FinBeacon non calcola valutazioni d'azienda: legge il bilancio e i flussi prospettici per valutare
+la sostenibilità del debito e documentarne il giudizio. Come funziona è nel [metodo](/#metodo);
+per vederlo sui numeri di uno studio si può [chiedere una demo](/#richiesta).
