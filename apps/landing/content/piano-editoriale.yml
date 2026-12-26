@@ -1040,7 +1040,7 @@ voci:
     link_interni: ["ebitda"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: ebitda-adjusted
     data: 2026-12-23
     verifica: "Esempio solo con <Conto>."
@@ -1074,8 +1074,22 @@ voci:
     link_interni: ["free-cash-flow"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: discounted-cash-flow
+    data: 2026-12-26
     verifica: "Nessun tasso o multiplo senza fonte dichiarata."
+    note: >
+      Fonti lette il 24/12/2026: PIV 2026 exposure draft (dicembre 2025), parr. III.1.12-13, 16-17,
+      21, 24, 31-32, 35-38, 44-46, 49-51, 53-56, III.2.5, III.3.5, III.3.11 (pagg. 59-72); pagina PIV
+      del sito OIV (testo definitivo varato, applicazione dal 1/1/2027, consultabile ma non
+      scaricabile: numerazione non riscontrata); OIC 9 (dic. 2016, emendamenti 9/6/2022), parr. 5-6,
+      22-26, 30, 37 e Motivazioni parr. 5, 10, 15; artt. 2426 n. 3, 2435-bis, 2437-ter (commi 2 e 4)
+      e 2473 (comma 3) c.c. su Normattiva. Nessun tasso, premio o multiplo citato; nessuna soglia
+      del DSCR. Esempi solo con <Conto>: lo sconto dei flussi non è fra i componenti, quindi niente
+      esempio numerico di attualizzazione (servirebbe un componente apposito). Il par. 30 dell'OIC
+      9 riporta limiti (4,4/8,8 mln) diversi da quelli vigenti dell'art. 2435-bis (5,5/11 mln):
+      segnalato nella guida. Query da autocompletamento del 24/12: «discounted cash flow come si
+      calcola», «formula», «metodo dcf esempio», «metodo dcf excel», «metodo finanziario dcf».
 
   - id: multipli-ebitda
     calendario: M3-W3-01
