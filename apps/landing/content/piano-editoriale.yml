@@ -1074,7 +1074,7 @@ voci:
     link_interni: ["free-cash-flow"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: discounted-cash-flow
     data: 2026-12-26
     verifica: "Nessun tasso o multiplo senza fonte dichiarata."
@@ -1111,8 +1111,22 @@ voci:
     link_interni: ["ebitda", "ebitda-adjusted"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: multipli-ebitda
+    data: 2026-12-30
     verifica: "Multipli di settore solo da fonte dichiarata e datata (es. Damodaran), con link."
+    note: >
+      Fonti lette il 28/12/2026: A. Damodaran, vebitdaEurope.xls (aggiornamento del 9/1/2026, dati
+      TTM al terzo trimestre 2025; EV aggregato / EBITDA aggregato; EV = capitalizzazione + debito
+      totale - cassa) e pagine data.html e datacurrent.html (prossimo aggiornamento a inizio gennaio
+      2027: la tabella della guida va aggiornata allora); PIV 2026 exposure draft, parr. III.1.7,
+      III.1.12, III.1.38-43, III.1.55, III.4.3-4, III.4.11 (pagg. 59-76); pagina PIV del sito OIV
+      (testo definitivo dal 1/1/2027, non scaricabile); CNDCEC «Nozione di Ebitda e PFN» (marzo
+      2024), pag. 8 ed esempi 1, 1.1 e 2 (pagg. 22-26, numerazione a piè di pagina); glossario di
+      Borsa Italiana, voce Enterprise Value. Il 6x dell'esempio CNDCEC non è citato come valore di
+      riferimento. Nessuna soglia del DSCR. Query da autocompletamento del 28/12: «multipli ebitda
+      damodaran», «italia», «per settore 2025», «per valutazione azienda», «ev ebitda meglio alto o
+      basso», «ev ebitda significato».
 
   - id: dso-giorni-incasso
     calendario: M3-W3-02

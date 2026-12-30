@@ -1,0 +1,227 @@
+---
+titolo: "Multipli EBITDA per settore: come si usano e dove trovarli"
+descrizione: "EV/EBITDA per settore con fonte e data, come si applica il multiplo a un'azienda non quotata, la coerenza fra EBITDA e PFN e le cautele dei PIV."
+data: 2026-12-30
+autore: alessandro-di-lonardo
+argomento: indicatori
+parolaChiave: "multipli ebitda per settore"
+fonti:
+  - titolo: "OIV, Principi Italiani di Valutazione 2026 – Exposure draft (dicembre 2025)"
+    url: "https://www.fondazioneoiv.it/wp-content/uploads/2025/12/ED-PRINCIPI-ITALIANI-DI-VALUTAZIONE-2026-1-1.pdf"
+  - titolo: "OIV, PIV – Principi Italiani di Valutazione, edizione 2026 (pagina di presentazione)"
+    url: "https://www.fondazioneoiv.it/piv/"
+  - titolo: "CNDCEC, documento di ricerca «Nozione di Ebitda e Posizione Finanziaria Netta (PFN) per fini valutativi e negoziali», marzo 2024"
+    url: "https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf"
+  - titolo: "A. Damodaran, NYU Stern – Enterprise value multiples by industry, Europe (aggiornamento di gennaio 2026)"
+    url: "https://pages.stern.nyu.edu/~adamodar/pc/datasets/vebitdaEurope.xls"
+  - titolo: "A. Damodaran, NYU Stern – Current data: date di aggiornamento e criteri"
+    url: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+  - titolo: "Borsa Italiana, Glossario finanziario – Enterprise Value"
+    url: "https://www.borsaitaliana.it/borsa/glossario/enterprise-value.html"
+correlati: [ebitda-adjusted, ebitda, pfn-ebitda, discounted-cash-flow]
+---
+
+Un multiplo (o moltiplicatore) EBITDA per settore è il rapporto medio fra enterprise value ed EBITDA delle società
+comparabili di quel settore. Si moltiplica l'EBITDA dell'azienda da valutare per il multiplo, si
+ottiene il valore del capitale investito e si sottrae la posizione finanziaria netta. Il risultato
+regge solo se comparabili, EBITDA e PFN sono costruiti in modo coerente.
+
+## Come si usano i multipli EBITDA?
+
+Il multiplo si applica a un EBITDA normalizzato e porta all'enterprise value (EV); il valore
+del capitale proprio si ottiene sottraendo la PFN. È lo schema del documento di ricerca del
+[CNDCEC su EBITDA e PFN](https://commercialisti.it/wp-content/uploads/2024/04/20240313-Nozione-Ebitda-e-PFN_format-CNDCEC_def.pdf)
+(marzo 2024): nell'esempio 1, una cessione di un'azienda manifatturiera, il valore dell'equity è
+EV meno PFN, con l'EV dato da EBITDA per un moltiplicatore di mercato assunto nel caso (pagg.
+22-23). Il moltiplicatore dell'esempio è un'ipotesi del caso, non un valore di riferimento.
+
+I passaggi, in ordine:
+
+1. si sceglie il campione di società quotate o di transazioni comparabili e si rileva il multiplo;
+2. si calcola l'EBITDA dell'azienda con le rettifiche di normalizzazione;
+3. si moltiplica l'EBITDA per il multiplo: è l'enterprise value;
+4. si sottrae la PFN, costruita con la stessa impostazione dell'EBITDA: è l'equity value.
+
+Nei [Principi Italiani di Valutazione](https://www.fondazioneoiv.it/wp-content/uploads/2025/12/ED-PRINCIPI-ITALIANI-DI-VALUTAZIONE-2026-1-1.pdf)
+i multipli sono il metodo comparativo di mercato: si applicano a grandezze di stock (patrimonio
+netto, capitale investito) o di flusso (ricavi, EBITDA, EBIT, reddito netto, free cash flow)
+multipli ricavati dalle capitalizzazioni di Borsa di società comparabili o dai prezzi di
+transazioni su quote di società comparabili (par. III.1.39, pag. 65). Appartengono all'approccio
+del mercato, distinto da quello del reddito (DCF, metodo reddituale) e da quello del costo (par.
+III.1.7, pag. 59).
+
+### Che cos'è l'EV/EBITDA
+
+L'EV/EBITDA è il rapporto fra il valore di mercato di capitale proprio e debito, al netto della
+cassa, e l'EBITDA. Il [glossario di Borsa Italiana](https://www.borsaitaliana.it/borsa/glossario/enterprise-value.html)
+definisce l'enterprise value come valore di mercato di capitale di debito e capitale proprio e lo
+indica come base dei multipli EV/EBIT ed EV/EBITDA. Nei dati di Damodaran l'EV è capitalizzazione
+di Borsa più debito totale meno cassa.
+
+Il multiplo implicito in un'offerta si ricava al contrario. Importi inventati:
+
+<Rapporto
+  nome="Multiplo EV/EBITDA implicito nell'offerta"
+  num={["Enterprise value offerto", 5400000]}
+  den={["EBITDA adjusted dell'ultimo esercizio", 720000]}
+  formato="x"
+/>
+
+### EV/EBITDA: meglio alto o basso?
+
+Né l'uno né l'altro in assoluto: un multiplo alto dice che il mercato paga di più ogni euro di
+EBITDA. Il multiplo incorpora il profilo di redditività, crescita e rischio dei comparabili, e
+proprio per questo i PIV avvertono che il metodo può dare risultati fuorvianti quando estende
+all'azienda da valutare profili che essa non ha (par. III.1.39). Prima di dire che un'azienda «vale
+poco» rispetto al settore, va spiegato perché dovrebbe valere come i comparabili.
+
+## Dove si trovano i multipli per settore?
+
+Una fonte gratuita, pubblica e datata è la banca dati di Aswath Damodaran (NYU Stern), che pubblica una
+volta l'anno gli EV/EBITDA per settore, separati per area geografica: Stati Uniti, Europa,
+Giappone, mercati emergenti e altre. Per i prezzi di transazioni servono banche dati di
+operazioni; i PIV chiedono di ricordare che quei multipli hanno una valenza informativa diversa da
+quelli di Borsa (par. III.1.41, pag. 65).
+
+Cosa c'è dietro il numero di Damodaran, secondo le sue note:
+
+- **data**: ultimo aggiornamento completo il 9 gennaio 2026; i dati riflettono gli ultimi dodici
+  mesi fino al terzo trimestre 2025; il prossimo aggiornamento è annunciato per inizio gennaio 2027;
+- **calcolo**: EV aggregato del settore diviso EBITDA aggregato, non la mediana delle singole
+  società; le società grandi pesano di più;
+- **settori**: una classificazione dell'autore, in inglese, che non coincide con i codici ATECO;
+- **due colonne**: solo società con EBITDA positivo, oppure tutte le società.
+
+### Multipli EV/EBITDA per settore in Europa (gennaio 2026)
+
+Una selezione di settori vicini alle imprese clienti di uno studio. Valori del file Europa,
+arrotondati a un decimale; nome del settore nell'originale fra parentesi.
+
+| Settore                                                              | Società | EV/EBITDA (EBITDA positivo) | EV/EBITDA (tutte) |
+| -------------------------------------------------------------------- | ------: | --------------------------: | ----------------: |
+| Macchinari (Machinery)                                               |     210 |                       15,0x |             17,4x |
+| Alimentare, trasformazione (Food Processing)                         |     173 |                       12,4x |             13,7x |
+| Materiali da costruzione (Building Materials)                        |      84 |                       14,3x |             16,5x |
+| Ingegneria e costruzioni (Engineering/Construction)                  |     160 |                        9,7x |             11,7x |
+| Abbigliamento (Apparel)                                              |     109 |                       15,2x |             16,5x |
+| Servizi alle imprese e ai consumatori (Business & Consumer Services) |     176 |                       12,8x |             14,6x |
+| Distribuzione (Retail – Distributors)                                |     117 |                       11,6x |             12,7x |
+| Trasporti (Transportation)                                           |      56 |                       12,6x |             15,4x |
+| Alberghi e gioco (Hotel/Gaming)                                      |     103 |                       10,9x |             12,7x |
+| Totale mercato, esclusi i finanziari                                 |    5757 |                       10,8x |             11,9x |
+
+Fonte: A. Damodaran, [Enterprise value multiples by industry, Europe](https://pages.stern.nyu.edu/~adamodar/pc/datasets/vebitdaEurope.xls),
+aggiornamento di gennaio 2026. Per le banche il file non riporta l'EV/EBITDA, e per gli altri servizi finanziari i valori sono
+molto lontani dal resto della tabella: per questo la riga di totale qui sopra li esclude.
+
+<Nota>
+  Sono multipli di società quotate europee, calcolati su dati aggregati. Per i PIV una valutazione
+  che assume a riferimento società quotate potrebbe non essere adeguata per un'azienda non quotata
+  senza adeguati correttivi (par. III.1.41, pag. 65): il numero della tabella è un punto di partenza
+  da motivare, non il multiplo del cliente.
+</Nota>
+
+## Multipli di Borsa e azienda non quotata: cosa va corretto
+
+Il passaggio dai multipli di quotate a una PMI non quotata richiede correttivi espliciti. La tabella
+riassume cosa chiedono di considerare i PIV.
+
+| Aspetto                 | Cosa dicono i PIV                                                                                                                        |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Liquidità               | uno sconto per mancanza di liquidità si applica al valore ottenuto con multipli di quotate su una società non quotata (III.4.3, pag. 75) |
+| Controllo               | i multipli di transazioni possono incorporare premi di controllo o sconti per mancanza di liquidità (III.1.41)                           |
+| Data e contesto         | transazioni avvenute in contesti di mercato diversi da quelli alla data della valutazione richiedono correttivi (III.1.41)               |
+| Parti correlate         | se le transazioni sono fra parti correlate, il valore segnaletico può essere molto ridotto (III.1.41)                                    |
+| Premi e sconti          | vanno applicati con cautela, verificando che numeratore e denominatore del multiplo non siano già omogenei (III.4.11, pag. 76)           |
+| Fonte di premi e sconti | vanno indicate le fonti delle evidenze di mercato, i criteri di scelta e il livello di valore cui si riferiscono (III.4.4, pag. 75)      |
+
+### Il campione e la dispersione
+
+Chi valuta deve motivare la scelta del campione, dei multipli e del modo di misurarli, spiegare la
+dispersione dei multipli rilevati e illustrare l'omogeneità dei comparabili con l'azienda (par.
+III.1.40, pag. 65). Per posizionare l'azienda nel campione può servire una regressione fra il
+multiplo e uno o più driver; vanno evitate le medie semplici di multipli molto dispersi, o di
+multipli poco dispersi ma riferiti a società molto diverse (par. III.1.42, pag. 65). Un multiplo
+«di settore» preso da una tabella è una sintesi di un campione che nessuno ha scelto per il
+cliente: va giustificato.
+
+## Quale EBITDA si moltiplica?
+
+Un EBITDA normalizzato, con le rettifiche dichiarate, e coerente con la PFN che si sottrae dopo.
+Il documento CNDCEC riporta la definizione di «Ebitda normalizzato» di un contratto di
+compravendita: EBITDA più i canoni di leasing finanziario, più o meno le rettifiche per operazioni
+con parti correlate non conformi al mercato, più o meno i ricavi e costi inusuali e non ricorrenti
+(pag. 8). Come si costruisce, voce per voce, è nella [guida sull'EBITDA adjusted](/guide/ebitda-adjusted);
+il punto di partenza dal conto economico è nella [guida sull'EBITDA](/guide/ebitda).
+
+La coerenza conta perché ogni rettifica cambia due numeri. I canoni di leasing finanziario si
+tolgono dai costi per coerenza con la PFN che include il debito residuo dei contratti: senza la
+coppia di rettifiche il leasing si conterebbe due volte (pag. 8). Nell'esempio 1.1 del documento,
+ai canoni riaggiunti all'EBITDA corrisponde il debito residuo verso la società di leasing aggiunto
+alla PFN (pagg. 23-24). Nell'esempio 2 l'EBITDA della target viene rettificato dopo la due
+diligence, e solo su quell'importo si applica «il multiplo di riferimento concordato tra le parti»
+(pagg. 25-26).
+
+## Dall'enterprise value al valore delle quote
+
+L'EV dice quanto vale l'azienda per tutti i finanziatori; per arrivare all'equity si sottrae la
+PFN. Nelle imprese non finanziarie, se si stima il capitale investito operativo, dal valore delle
+attività va sottratto il valore di mercato delle passività finanziarie (PIV, par. III.1.55, pag.
+68). La sintesi valutativa richiede anche di aggiungere gli elementi attivi e passivi non inclusi
+nella stima con i multipli (par. III.1.43, pagg. 65-66).
+
+Importi inventati, con l'EV del riquadro precedente:
+
+<Conto
+  totale="Valore del capitale proprio (equity value)"
+  righe={[
+    ["Enterprise value (EBITDA adjusted per multiplo)", 5400000],
+    ["Posizione finanziaria netta, con debito residuo dei leasing", -1650000],
+    ["Attività accessorie stimate a parte, al netto delle imposte", 300000],
+  ]}
+/>
+
+La PFN pesa sul risultato più di quanto sembri: a parità di EV, ogni euro di debito in più è un
+euro di equity in meno. Il rapporto fra PFN ed EBITDA, letto dal motore di FinBeacon sul cliente
+di esempio:
+
+<Formula chiave="gi" />
+
+Come si costruisce la PFN e quali voci si dichiarano è nella [guida su PFN/EBITDA](/guide/pfn-ebitda).
+
+## Multipli e DCF: confronto o alternativa?
+
+Più spesso confronto. Nel DCF, i PIV indicano il confronto con una stima basata sui moltiplicatori
+di società confrontabili, opportunamente scelte, come utile controllo del valore terminale (par.
+III.1.38, pagg. 64-65); l'uso dei multipli per stimare il valore terminale è un esempio di
+combinazione di più approcci (par. III.1.7). Se i due metodi danno risultati lontani, la soluzione
+non è la media: i PIV chiedono di evitare più metodi che non esprimono un percorso razionale e di
+non concludere con un intervallo molto ampio o con la semplice media dei risultati (par. III.1.12,
+pagg. 59-60). Come funziona il DCF è nella [guida sul discounted cash flow](/guide/discounted-cash-flow).
+
+### Quale testo dei PIV si cita
+
+I paragrafi citati sono quelli dell'exposure draft dei PIV 2026 (dicembre 2025). La
+[pagina dei PIV sul sito dell'OIV](https://www.fondazioneoiv.it/piv/), consultata il 28 dicembre
+2026, indica che il testo definitivo è stato varato, con applicazione dal 1° gennaio 2027, e che è
+consultabile ma non scaricabile: prima di citare un paragrafo in una relazione di stima, va
+riscontrata la numerazione sul testo definitivo.
+
+## Cosa verificare, in quest'ordine
+
+1. **La fonte del multiplo**: nome, area geografica, data di aggiornamento, quotate o transazioni.
+   Un multiplo senza data non si usa.
+2. **Il calcolo del multiplo**: aggregato o mediana, solo EBITDA positivi o tutte le società,
+   numero di società del settore.
+3. **La comparabilità**: dimensione, crescita, redditività e rischio del cliente rispetto al
+   campione, con le ragioni scritte.
+4. **L'EBITDA**: normalizzato, con ogni rettifica elencata e documentata.
+5. **La PFN**: costruita con la stessa impostazione dell'EBITDA (leasing, debiti scaduti, debt
+   like items).
+6. **I correttivi**: sconto per mancanza di liquidità, premi o sconti di controllo, con fonte e
+   livello di valore.
+7. **Il riscontro**: confronto con un metodo basato sui flussi e spiegazione delle differenze.
+
+FinBeacon non calcola valutazioni d'azienda: calcola EBITDA, PFN e gli indicatori di sostenibilità
+del debito su cui una stima con i multipli si appoggia, e ne documenta il giudizio. Come funziona è
+nel [metodo](/#metodo); per vederlo sui numeri di uno studio si può [chiedere una demo](/#richiesta).
