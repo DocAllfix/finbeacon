@@ -1111,7 +1111,7 @@ voci:
     link_interni: ["ebitda", "ebitda-adjusted"]
     cta: demo
     priorita: 1
-    stato: in-pr
+    stato: pubblicata
     slug: multipli-ebitda
     data: 2026-12-30
     verifica: "Multipli di settore solo da fonte dichiarata e datata (es. Damodaran), con link."
@@ -1143,8 +1143,22 @@ voci:
     link_interni: ["budget-tesoreria", "capitale-circolante-netto"]
     cta: demo
     priorita: 1
-    stato: da-fare
+    stato: in-pr
+    slug: dso-giorni-medi-incasso
+    data: 2027-01-02
     verifica: 'Esempio solo con <Rapporto formato="giorni">.'
+    note: >
+      Fonti lette il 31/12/2026: documento CNDCEC e FNC «Il budget di tesoreria» (19/05/2026), pagg.
+      18, 19, 25 (lett. b e nota 12), 26 (lett. c ed e, obiettivi operativi) e 28 (lett. j e k,
+      errori comuni), numerazione stampata; artt. 4 (commi 1-4, testo in vigore dal 01/01/2020) e 7
+      (comma 1) D.Lgs. 231/2002; artt. 2424 (C.II), 2425-bis (primo comma) e 2435-bis (secondo comma)
+      c.c.; art. 3, commi 3 e 4, CCII (Normattiva, testo vigente); OIC 15 (dic. 2016, emendamenti
+      4/5/2022), parr. 59 (pag. 14), 71, 73 e 75 (pag. 16). L'art. 18 del DPR 633/1972 (rivalsa
+      IVA) non è citato: su Normattiva risulta abrogato dal D.Lgs. 19 gennaio 2026, n. 10, e la
+      norma che lo sostituisce non è stata letta. Il DPO ha solo la formula («stessa logica DSO»):
+      se si fa una guida a sé, collegarla. Nessuna soglia del DSCR citata. Query da
+      autocompletamento del 31/12: «giorni medi di incasso formula», «dso calcolo», «dso dpo dio»,
+      «giorni medi di incasso e pagamento», «dso clienti». Aggiunto il link da capitale-circolante-netto.
 
   - id: dscr-pillar-kw
     calendario: M3-W4-01
